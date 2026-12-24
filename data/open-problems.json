@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "tier": "Measurement",
+    "question": "Which size figures describe a model once stored, activated, and loaded parameters differ?",
+    "evidence": "Gemma 3n E2B loads 1.91 B of more than 5 B parameters; the sources for five of nine 2026 models omit training tokens"
+  },
+  {
+    "n": 2,
+    "tier": "Measurement",
+    "question": "How can decoding speed on a given device be predicted before deployment?",
+    "evidence": "Measured rates reach 0.37 to 0.88 of the bandwidth bound"
+  },
+  {
+    "n": 3,
+    "tier": "Measurement",
+    "question": "How can energy be compared across studies, runtimes, and scales of use?",
+    "evidence": "0.10 against 0.24 Wh for one service under two accounting methods; 2.6-fold range across three runtimes"
+  },
+  {
+    "n": 4,
+    "tier": "Measurement",
+    "question": "How do small and large models compare when accuracy, tokens, memory, and energy are recorded together?",
+    "evidence": "Seven of 11 matched rows are vendor-reported; SLM-Bench and MobileAIBench stop at 7 B"
+  },
+  {
+    "n": 5,
+    "tier": "Methods at small scale",
+    "question": "How do compression and architectural levers combine below 3 B parameters?",
+    "evidence": "Cache conversion costs 2.24 accuracy points at 135 M against 0.30 at 7 B"
+  },
+  {
+    "n": 6,
+    "tier": "Methods at small scale",
+    "question": "When does a design found on one accelerator transfer to another?",
+    "evidence": "Rankings carry over between phone CPUs; optima may differ on NPUs"
+  },
+  {
+    "n": 7,
+    "tier": "Methods at small scale",
+    "question": "Can multi-token drafting offset over-segmentation in low-resource languages?",
+    "evidence": "EAGLE-3 on 8 B: 2.38-fold speedup in English, slowdown to 0.71 in Japanese"
+  },
+  {
+    "n": 8,
+    "tier": "Methods at small scale",
+    "question": "Can edge–cloud speculation pay off beyond short round trips?",
+    "evidence": "Latency advantage ends near 50 ms in one system; modeled break-even at 30 to 39 ms"
+  },
+  {
+    "n": 9,
+    "tier": "Assurance",
+    "question": "How much of a tuned model's gain survives a change of scenario, site, or base model?",
+    "evidence": "Medical adaptation beats its base in 12.1% of 3-shot comparisons; readmission AUC of 74.6% to 51.2% across hospitals"
+  },
+  {
+    "n": 10,
+    "tier": "Assurance",
+    "question": "Which safety and privacy properties survive quantization?",
+    "evidence": "Retained knowledge after unlearning rises from 21% to 83%; refusal of harmful requests falls slightly in one study, jailbreak success also falls slightly in another"
+  },
+  {
+    "n": 11,
+    "tier": "Assurance",
+    "question": "How can safety and fairness be told apart from inability, in every language served?",
+    "evidence": "Low attack success can reflect weak language ability; safety labels agree across 12 Indic languages in 12.8% of cases"
+  },
+  {
+    "n": 12,
+    "tier": "Assurance",
+    "question": "How do collaboration signals hold up under attack?",
+    "evidence": "White-box adversarial prefixes send 88–100% of queries to the strong model; 7.5% leakage in one system; two collaborative training methods test no attacks"
+  }
+]

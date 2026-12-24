@@ -1,0 +1,15 @@
+{
+  "name": "Awesome SLM",
+  "tagline": "Small language models: papers, models and tools for building, running and trusting language models that fit your device.",
+  "repo": "AI-in-Transportation-Lab/awesome-slm",
+  "site": "https://ai-in-transportation-lab.github.io/awesome-slm/",
+  "search_date": "2026-12-22",
+  "paper": {
+    "title": "Small Language Models: A Unified Survey",
+    "authors": ["Gaurab Chhetri", "Shriyank Somvanshi", "Md Monzurul Islam", "Biplov Pandey", "Irfan Sarwar Pranjol", "Subasish Das"],
+    "affiliation": "Texas State University",
+    "year": 2026,
+    "doi": null,
+    "preprint": null
+  }
+}

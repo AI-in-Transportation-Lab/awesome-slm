@@ -1,0 +1,272 @@
+[
+  {
+    "group": "Run on a device",
+    "name": "llama.cpp",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "description": "C and C++ inference for CPUs, GPUs and phones, using the GGUF format",
+    "language": "C++",
+    "license": "MIT",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Run on a device",
+    "name": "MLX LM",
+    "url": "https://github.com/ml-explore/mlx-lm",
+    "description": "Generation and fine-tuning on Apple silicon",
+    "language": "Python",
+    "license": "MIT",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Run on a device",
+    "name": "ExecuTorch",
+    "url": "https://github.com/pytorch/executorch",
+    "description": "PyTorch runtime for mobile, embedded and edge devices",
+    "language": "Python",
+    "license": "BSD-3-Clause",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Run on a device",
+    "name": "LiteRT-LM",
+    "url": "https://github.com/google-ai-edge/LiteRT-LM",
+    "description": "Google's inference framework for language models on edge devices",
+    "language": "C++",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Run on a device",
+    "name": "MLC LLM",
+    "url": "https://github.com/mlc-ai/mlc-llm",
+    "description": "Compiles models for phones, browsers and desktop GPUs",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Run on a device",
+    "name": "MNN",
+    "url": "https://github.com/alibaba/MNN",
+    "description": "Alibaba's lightweight inference engine for on-device models",
+    "language": "C++",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Run on a device",
+    "name": "mllm",
+    "url": "https://github.com/UbiquitousLearning/mllm",
+    "description": "Multimodal language models on mobile devices",
+    "language": "C++",
+    "license": "MIT",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Run on a device",
+    "name": "ONNX Runtime GenAI",
+    "url": "https://github.com/microsoft/onnxruntime-genai",
+    "description": "Generation loop and model support for ONNX Runtime",
+    "language": "C++",
+    "license": "MIT",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Run on a device",
+    "name": "Transformers.js",
+    "url": "https://github.com/huggingface/transformers.js",
+    "description": "Runs models in the browser",
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Run on a device",
+    "name": "Ollama",
+    "url": "https://github.com/ollama/ollama",
+    "description": "Downloads and serves local models with one command",
+    "language": "Go",
+    "license": "MIT",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Run on a device",
+    "name": "PowerInfer",
+    "url": "https://github.com/Tiiny-AI/PowerInfer",
+    "description": "Local serving that exploits sparse activation",
+    "language": "C++",
+    "license": "MIT",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Compress",
+    "name": "LLM Compressor",
+    "url": "https://github.com/vllm-project/llm-compressor",
+    "description": "Quantization and sparsity for models served with vLLM",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Compress",
+    "name": "torchao",
+    "url": "https://github.com/pytorch/ao",
+    "description": "PyTorch-native quantization for training and inference",
+    "language": "Python",
+    "license": "BSD-3-Clause",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Compress",
+    "name": "bitsandbytes",
+    "url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+    "description": "8-bit and 4-bit quantization for PyTorch, used by QLoRA",
+    "language": "Python",
+    "license": "MIT",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Compress",
+    "name": "Model Optimizer",
+    "url": "https://github.com/NVIDIA/Model-Optimizer",
+    "description": "Quantization, distillation and pruning from NVIDIA",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Compress",
+    "name": "AWQ",
+    "url": "https://github.com/mit-han-lab/llm-awq",
+    "description": "Reference code for activation-aware weight quantization",
+    "language": "Python",
+    "license": "MIT",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Fine-tune and distill",
+    "name": "PEFT",
+    "url": "https://github.com/huggingface/peft",
+    "description": "LoRA, DoRA, AdaLoRA and other parameter-efficient methods",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Fine-tune and distill",
+    "name": "TRL",
+    "url": "https://github.com/huggingface/trl",
+    "description": "Supervised, preference and reinforcement fine-tuning",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Fine-tune and distill",
+    "name": "Unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "description": "Fine-tuning on a single local or Colab GPU",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Fine-tune and distill",
+    "name": "Axolotl",
+    "url": "https://github.com/axolotl-ai-cloud/axolotl",
+    "description": "Fine-tuning driven by a configuration file",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Fine-tune and distill",
+    "name": "DistillKit",
+    "url": "https://github.com/arcee-ai/DistillKit",
+    "description": "Distillation from a larger teacher model",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Fine-tune and distill",
+    "name": "SmolLM",
+    "url": "https://github.com/huggingface/smollm",
+    "description": "Training recipes and data for the SmolLM and SmolVLM families",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Work with a larger model",
+    "name": "RouteLLM",
+    "url": "https://github.com/lm-sys/RouteLLM",
+    "description": "Serves and evaluates routers between a weak and a strong model",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Work with a larger model",
+    "name": "Minions",
+    "url": "https://github.com/HazyResearch/minions",
+    "description": "Protocols that split work between a local and a cloud model",
+    "language": "Python",
+    "license": "MIT",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Work with a larger model",
+    "name": "SpecForge",
+    "url": "https://github.com/sgl-project/SpecForge",
+    "description": "Trains draft models for speculative decoding",
+    "language": "Python",
+    "license": "MIT",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Evaluate and measure",
+    "name": "LM Evaluation Harness",
+    "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+    "description": "Standard harness for language model benchmarks",
+    "language": "Python",
+    "license": "MIT",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Evaluate and measure",
+    "name": "Lighteval",
+    "url": "https://github.com/huggingface/lighteval",
+    "description": "Evaluation across several inference backends",
+    "language": "Python",
+    "license": "MIT",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Evaluate and measure",
+    "name": "MLPerf Mobile",
+    "url": "https://github.com/mlcommons/mobile_app_open",
+    "description": "The MLPerf benchmark app for phones",
+    "language": "C++",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Evaluate and measure",
+    "name": "Zeus",
+    "url": "https://github.com/ml-energy/zeus",
+    "description": "Measures and optimizes energy use of models",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "verified": "2026-12-24"
+  },
+  {
+    "group": "Evaluate and measure",
+    "name": "CodeCarbon",
+    "url": "https://github.com/mlco2/codecarbon",
+    "description": "Estimates emissions from compute",
+    "language": "Python",
+    "license": "MIT",
+    "verified": "2026-12-24"
+  }
+]
