@@ -1,0 +1,2387 @@
+[
+  {
+    "id": "li2025collaborative",
+    "title": "Collaborative Inference and Learning between Edge SLMs and Cloud LLMs: A Survey of Algorithms, Execution, and Open Challenges",
+    "authors": "Li et al.",
+    "year": 2026,
+    "venue": "ACM Computing Surveys",
+    "url": "https://doi.org/10.1145/3838593",
+    "topic": "surveys"
+  },
+  {
+    "id": "subramanian2025slms",
+    "title": "Small Language Models (SLMs) Can Still Pack a Punch: A Living Survey",
+    "authors": "Subramanian",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2501.05465",
+    "topic": "surveys"
+  },
+  {
+    "id": "shah2026small",
+    "title": "Small Language Models: Architecture, Evolution, and the Future of Artificial Intelligence",
+    "authors": "Shah et al.",
+    "year": 2026,
+    "venue": "Preprints.org",
+    "url": "https://doi.org/10.20944/preprints202601.0973.v1",
+    "topic": "surveys"
+  },
+  {
+    "id": "garg2025rise",
+    "title": "The Rise of Small Language Models in Healthcare: A Comprehensive Survey",
+    "authors": "Garg et al.",
+    "year": 2026,
+    "venue": "Computer Science Review",
+    "url": "https://doi.org/10.1016/j.cosrev.2026.100999",
+    "topic": "surveys"
+  },
+  {
+    "id": "wang2025comprehensive",
+    "title": "A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness",
+    "authors": "Wang et al.",
+    "year": 2025,
+    "venue": "ACM Transactions on Intelligent Systems and Technology",
+    "url": "https://doi.org/10.1145/3768165",
+    "topic": "surveys"
+  },
+  {
+    "id": "wang2025survey",
+    "title": "A Survey on Collaborating Small and Large Language Models for Performance, Cost-Effectiveness, Cloud-Edge Privacy, and Trustworthiness",
+    "authors": "Wang et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2510.13890",
+    "topic": "surveys"
+  },
+  {
+    "id": "chen2025collabmech",
+    "title": "A Survey on Collaborative Mechanisms Between Large and Small Language Models",
+    "authors": "Chen et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2505.07460",
+    "topic": "surveys"
+  },
+  {
+    "id": "matarazzo2025survey",
+    "title": "A Survey on Large Language Models with Some Insights on Their Capabilities and Limitations",
+    "authors": "Matarazzo and Torlone",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2501.04040",
+    "topic": "surveys"
+  },
+  {
+    "id": "van2025survey",
+    "title": "A Survey on Small Language Models",
+    "authors": "Nguyen et al.",
+    "year": 2025,
+    "venue": "RANLP",
+    "url": "https://doi.org/10.26615/978-954-452-098-4-093",
+    "topic": "surveys"
+  },
+  {
+    "id": "yang2025performance",
+    "title": "Performance Evaluation and Application Potential of Small Large Language Models in Complex Sentiment Analysis Tasks",
+    "authors": "Yang et al.",
+    "year": 2025,
+    "venue": "IEEE Access",
+    "url": "https://doi.org/10.1109/ACCESS.2025.3549733",
+    "topic": "surveys"
+  },
+  {
+    "id": "belcak2025small",
+    "title": "Small Language Models Are the Future of Agentic AI",
+    "authors": "Belcak et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2506.02153",
+    "topic": "surveys"
+  },
+  {
+    "id": "rao2025small",
+    "title": "Small Language Models in Healthcare: Capabilities, Challenges, and Future Directions",
+    "authors": "Rao et al.",
+    "year": 2025,
+    "venue": "IC3",
+    "url": "https://doi.org/10.1109/IC366947.2025.11290378",
+    "topic": "surveys"
+  },
+  {
+    "id": "patnaik2025small",
+    "title": "Small Vision-Language Models: A Survey on Compact Architectures and Techniques",
+    "authors": "Patnaik et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2503.10665",
+    "topic": "surveys"
+  },
+  {
+    "id": "corradini2025state",
+    "title": "State of the Art and Future Directions of Small Language Models: A Systematic Review",
+    "authors": "Corradini et al.",
+    "year": 2025,
+    "venue": "Big Data and Cognitive Computing",
+    "url": "https://doi.org/10.3390/bdcc9070189",
+    "topic": "surveys"
+  },
+  {
+    "id": "gallegos2024bias",
+    "title": "Bias and fairness in large language models: A survey",
+    "authors": "Gallegos et al.",
+    "year": 2024,
+    "venue": "Computational Linguistics",
+    "url": "https://doi.org/10.1162/coli_a_00524",
+    "topic": "surveys"
+  },
+  {
+    "id": "ye2025kvcaching",
+    "title": "Keep the Cost Down: A Review on Methods to Optimize LLM's KV-Cache Consumption",
+    "authors": "Shi et al.",
+    "year": 2024,
+    "venue": "COLM",
+    "url": "https://doi.org/10.52202/087200-0146",
+    "topic": "surveys"
+  },
+  {
+    "id": "xu2024device",
+    "title": "On-Device Language Models: A Comprehensive Review",
+    "authors": "Xu et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2409.00088",
+    "topic": "surveys"
+  },
+  {
+    "id": "lu2024small",
+    "title": "Small Language Models: Survey, Measurements, and Insights",
+    "authors": "Lu et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2409.15790",
+    "topic": "surveys"
+  },
+  {
+    "id": "sardana2024beyond",
+    "title": "Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws",
+    "authors": "Sardana et al.",
+    "year": 2024,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2401.00448",
+    "topic": "foundations"
+  },
+  {
+    "id": "schaeffer2023mirage",
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Schaeffer et al.",
+    "year": 2023,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/075280-2425",
+    "topic": "foundations"
+  },
+  {
+    "id": "fu2023specializing",
+    "title": "Specializing Smaller Language Models towards Multi-Step Reasoning",
+    "authors": "Fu et al.",
+    "year": 2023,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2301.12726",
+    "topic": "foundations"
+  },
+  {
+    "id": "gunasekar2023textbooks",
+    "title": "Textbooks Are All You Need",
+    "authors": "Gunasekar et al.",
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2306.11644",
+    "topic": "foundations"
+  },
+  {
+    "id": "eldan2023tinystories",
+    "title": "TinyStories: How Small Can Language Models Be and Still Speak Coherent English?",
+    "authors": "Eldan and Li",
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2305.07759",
+    "topic": "foundations"
+  },
+  {
+    "id": "wei2022emergent",
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Wei et al.",
+    "year": 2022,
+    "venue": "Transactions on Machine Learning Research",
+    "url": "https://arxiv.org/abs/2206.07682",
+    "topic": "foundations"
+  },
+  {
+    "id": "hoffmann2022chinchilla",
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": "Hoffmann et al.",
+    "year": 2022,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/068431-2176",
+    "topic": "foundations"
+  },
+  {
+    "id": "schick2021s",
+    "title": "It’s not just size that matters: Small language models are also few-shot learners",
+    "authors": "Schick and Schütze",
+    "year": 2021,
+    "venue": "NAACL",
+    "url": "https://doi.org/10.18653/v1/2021.naacl-main.185",
+    "topic": "foundations"
+  },
+  {
+    "id": "gemma4_techreport",
+    "title": "Gemma 4 Technical Report",
+    "authors": "Gemma Team et al.",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2607.02770",
+    "topic": "model-reports"
+  },
+  {
+    "id": "liquid2026lfm25",
+    "title": "In-Place Tokenizer Expansion for Pre-trained LLMs",
+    "authors": "Smith et al.",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2607.15232",
+    "topic": "model-reports"
+  },
+  {
+    "id": "liquid2026lfm3",
+    "title": "LFM3 Technical Report",
+    "authors": "Agarwal et al.",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2612.00514",
+    "topic": "model-reports"
+  },
+  {
+    "id": "liu2026ministral3",
+    "title": "Ministral 3",
+    "authors": "Liu et al.",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2601.08584",
+    "topic": "model-reports"
+  },
+  {
+    "id": "mobilemoe2026",
+    "title": "MobileMoE: Scaling On-Device Mixture of Experts",
+    "authors": "Chen et al.",
+    "year": 2026,
+    "venue": "NeurIPS",
+    "url": "https://arxiv.org/abs/2605.27358",
+    "topic": "model-reports"
+  },
+  {
+    "id": "tinyaya2026",
+    "title": "Tiny Aya: Bridging Scale and Multilingual Depth",
+    "authors": "Salamanca et al.",
+    "year": 2026,
+    "venue": "COLM",
+    "url": "https://doi.org/10.52202/087202-0752",
+    "topic": "model-reports"
+  },
+  {
+    "id": "olmo2025olmo2",
+    "title": "2 OLMo 2 Furious",
+    "authors": "Team OLMo et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2501.00656",
+    "topic": "model-reports"
+  },
+  {
+    "id": "apple2025intelligence",
+    "title": "Apple Intelligence Foundation Language Models: Tech Report 2025",
+    "authors": "Li et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2507.13575",
+    "topic": "model-reports"
+  },
+  {
+    "id": "ma2025bitnet2b4t",
+    "title": "BitNet b1.58 2B4T Technical Report",
+    "authors": "Ma et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2504.12285",
+    "topic": "model-reports"
+  },
+  {
+    "id": "martins2024eurollm",
+    "title": "EuroLLM: Multilingual Language Models for Europe",
+    "authors": "Martins et al.",
+    "year": 2025,
+    "venue": "Procedia Computer Science",
+    "url": "https://doi.org/10.1016/j.procs.2025.02.260",
+    "topic": "model-reports"
+  },
+  {
+    "id": "zuo2025falconh1",
+    "title": "Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance",
+    "authors": "Zuo et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2507.22448",
+    "topic": "model-reports"
+  },
+  {
+    "id": "gemma3_techreport",
+    "title": "Gemma 3 Technical Report",
+    "authors": "Gemma Team et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2503.19786",
+    "topic": "model-reports"
+  },
+  {
+    "id": "dong2024hymba",
+    "title": "Hymba: A Hybrid-head Architecture for Small Language Models",
+    "authors": "Dong et al.",
+    "year": 2025,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2411.13676",
+    "topic": "model-reports"
+  },
+  {
+    "id": "liquid2025lfm2",
+    "title": "LFM2 Technical Report",
+    "authors": "Amini et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2511.23404",
+    "topic": "model-reports"
+  },
+  {
+    "id": "berseth2025nemotronh",
+    "title": "Nemotron-H: A Family of Accurate and Efficient Hybrid Mamba-Transformer Models",
+    "authors": "NVIDIA et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2504.03624",
+    "topic": "model-reports"
+  },
+  {
+    "id": "nvidia2025nemotronnano2",
+    "title": "NVIDIA Nemotron Nano 2: An Accurate and Efficient Hybrid Mamba-Transformer Reasoning Model",
+    "authors": "NVIDIA et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2508.14444",
+    "topic": "model-reports"
+  },
+  {
+    "id": "muennighoff2025olmoe",
+    "title": "OLMoE: Open Mixture-of-Experts Language Models",
+    "authors": "Muennighoff et al.",
+    "year": 2025,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2409.02060",
+    "topic": "model-reports"
+  },
+  {
+    "id": "abouelenin2025phi4mini",
+    "title": "Phi-4-Mini Technical Report: Compact yet Powerful Multimodal Language Models via Mixture-of-LoRAs",
+    "authors": "Microsoft et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2503.01743",
+    "topic": "model-reports"
+  },
+  {
+    "id": "yang2025qwen3",
+    "title": "Qwen3 Technical Report",
+    "authors": "Yang et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2505.09388",
+    "topic": "model-reports"
+  },
+  {
+    "id": "song2025smallthinker",
+    "title": "SmallThinker: A Family of Efficient Large Language Models Natively Trained for Local Deployment",
+    "authors": "Song et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2507.20984",
+    "topic": "model-reports"
+  },
+  {
+    "id": "warner2025modernbert",
+    "title": "Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference",
+    "authors": "Warner et al.",
+    "year": 2025,
+    "venue": "ACL",
+    "url": "https://doi.org/10.18653/v1/2025.acl-long.127",
+    "topic": "model-reports"
+  },
+  {
+    "id": "benallal2025smollm2",
+    "title": "SmolLM2: When Smol Goes Big – Data-Centric Training of a Fully Open Small Language Model",
+    "authors": "Ben Allal et al.",
+    "year": 2025,
+    "venue": "COLM",
+    "url": "https://doi.org/10.52202/087201-0130",
+    "topic": "model-reports"
+  },
+  {
+    "id": "bakouch2025smollm3",
+    "title": "SmolLM3-3B: Model Card",
+    "authors": "Hugging Face",
+    "year": 2025,
+    "venue": "Hugging Face",
+    "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B",
+    "topic": "model-reports"
+  },
+  {
+    "id": "gunter2024apple",
+    "title": "Apple Intelligence Foundation Language Models",
+    "authors": "Gunter et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2407.21075",
+    "topic": "model-reports"
+  },
+  {
+    "id": "muralidharan2024minitron",
+    "title": "Compact Language Models via Pruning and Knowledge Distillation",
+    "authors": "Muralidharan et al.",
+    "year": 2024,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/079017-1299",
+    "topic": "model-reports"
+  },
+  {
+    "id": "gemma2024gemma2",
+    "title": "Gemma 2: Improving Open Language Models at a Practical Size",
+    "authors": "Gemma Team et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2408.00118",
+    "topic": "model-reports"
+  },
+  {
+    "id": "gemma2024",
+    "title": "Gemma: Open Models Based on Gemini Research and Technology",
+    "authors": "Gemma Team et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2403.08295",
+    "topic": "model-reports"
+  },
+  {
+    "id": "hu2024minicpm",
+    "title": "MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies",
+    "authors": "Hu et al.",
+    "year": 2024,
+    "venue": "COLM",
+    "url": "https://doi.org/10.52202/087200-0249",
+    "topic": "model-reports"
+  },
+  {
+    "id": "liu2024mobilellm",
+    "title": "MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases",
+    "authors": "Liu et al.",
+    "year": 2024,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2402.14905",
+    "topic": "model-reports"
+  },
+  {
+    "id": "mehta2024openelm",
+    "title": "OpenELM: An Efficient Language Model Family with Open Training and Inference Framework",
+    "authors": "Mehta et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2404.14619",
+    "topic": "model-reports"
+  },
+  {
+    "id": "abdin2024phi3",
+    "title": "Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone",
+    "authors": "Abdin et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2404.14219",
+    "topic": "model-reports"
+  },
+  {
+    "id": "abdin2024phi4",
+    "title": "Phi-4 Technical Report",
+    "authors": "Abdin et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2412.08905",
+    "topic": "model-reports"
+  },
+  {
+    "id": "qwen2025qwen25",
+    "title": "Qwen2.5 Technical Report",
+    "authors": "Qwen Team et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2412.15115",
+    "topic": "model-reports"
+  },
+  {
+    "id": "botev2024recurrentgemma",
+    "title": "RecurrentGemma: Moving Past Transformers for Efficient Open Language Models",
+    "authors": "Botev et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2404.07839",
+    "topic": "model-reports"
+  },
+  {
+    "id": "grattafiori2024llama",
+    "title": "The Llama 3 Herd of Models",
+    "authors": "Grattafiori et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2407.21783",
+    "topic": "model-reports"
+  },
+  {
+    "id": "zhang2024tinyllama",
+    "title": "TinyLlama: An Open-Source Small Language Model",
+    "authors": "Zhang et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2401.02385",
+    "topic": "model-reports"
+  },
+  {
+    "id": "jiang2023mistral7b",
+    "title": "Mistral 7B",
+    "authors": "Jiang et al.",
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2310.06825",
+    "topic": "model-reports"
+  },
+  {
+    "id": "javaheripi2023phi2",
+    "title": "Phi-2: The Surprising Power of Small Language Models",
+    "authors": "Javaheripi and Bubeck",
+    "year": 2023,
+    "venue": "Microsoft Research",
+    "url": "https://www.microsoft.com/en-us/research/blog/phi-2-the-surprising-power-of-small-language-models/",
+    "topic": "model-reports"
+  },
+  {
+    "id": "biderman2023pythia",
+    "title": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+    "authors": "Biderman et al.",
+    "year": 2023,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2304.01373",
+    "topic": "model-reports"
+  },
+  {
+    "id": "zhang2022opt",
+    "title": "OPT: Open Pre-trained Transformer Language Models",
+    "authors": "Zhang et al.",
+    "year": 2022,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2205.01068",
+    "topic": "model-reports"
+  },
+  {
+    "id": "lan2020albert",
+    "title": "ALBERT: A Lite BERT for Self-supervised Learning of Language Representations",
+    "authors": "Lan et al.",
+    "year": 2020,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/1909.11942",
+    "topic": "model-reports"
+  },
+  {
+    "id": "sun2020mobilebert",
+    "title": "MobileBERT: a Compact Task-Agnostic BERT for Resource-Limited Devices",
+    "authors": "Sun et al.",
+    "year": 2020,
+    "venue": "ACL",
+    "url": "https://doi.org/10.18653/v1/2020.acl-main.195",
+    "topic": "model-reports"
+  },
+  {
+    "id": "jiao2020tinybert",
+    "title": "TinyBERT: Distilling BERT for Natural Language Understanding",
+    "authors": "Jiao et al.",
+    "year": 2020,
+    "venue": "Findings of EMNLP",
+    "url": "https://doi.org/10.18653/v1/2020.findings-emnlp.372",
+    "topic": "model-reports"
+  },
+  {
+    "id": "sanh2019distilbert",
+    "title": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",
+    "authors": "Sanh et al.",
+    "year": 2019,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/1910.01108",
+    "topic": "model-reports"
+  },
+  {
+    "id": "chen2025costoptimalgqa",
+    "title": "Cost-Optimal Grouped-Query Attention for Long-Context Modeling",
+    "authors": "Chen et al.",
+    "year": 2025,
+    "venue": "EMNLP",
+    "url": "https://doi.org/10.18653/v1/2025.emnlp-main.272",
+    "topic": "architecture"
+  },
+  {
+    "id": "wu2025mha2mla",
+    "title": "Towards Economical Inference: Enabling DeepSeek's Multi-Head Latent Attention in Any Transformer-based LLMs",
+    "authors": "Ji et al.",
+    "year": 2025,
+    "venue": "ACL",
+    "url": "https://doi.org/10.18653/v1/2025.acl-long.1597",
+    "topic": "architecture"
+  },
+  {
+    "id": "gloeckle2024multitoken",
+    "title": "Better & Faster Large Language Models via Multi-token Prediction",
+    "authors": "Gloeckle et al.",
+    "year": 2024,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2404.19737",
+    "topic": "architecture"
+  },
+  {
+    "id": "liu2024deepseekv2",
+    "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+    "authors": "DeepSeek-AI et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2405.04434",
+    "topic": "architecture"
+  },
+  {
+    "id": "dai2024deepseekmoe",
+    "title": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+    "authors": "Dai et al.",
+    "year": 2024,
+    "venue": "ACL",
+    "url": "https://doi.org/10.18653/v1/2024.acl-long.70",
+    "topic": "architecture"
+  },
+  {
+    "id": "gu2024mamba",
+    "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+    "authors": "Gu and Dao",
+    "year": 2024,
+    "venue": "COLM",
+    "url": "https://doi.org/10.52202/087200-0020",
+    "topic": "architecture"
+  },
+  {
+    "id": "devvrit2024matformer",
+    "title": "MatFormer: Nested Transformer for Elastic Inference",
+    "authors": "Devvrit et al.",
+    "year": 2024,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/079017-4461",
+    "topic": "architecture"
+  },
+  {
+    "id": "brandon2024cla",
+    "title": "Reducing Transformer Key-Value Cache Size with Cross-Layer Attention",
+    "authors": "Brandon et al.",
+    "year": 2024,
+    "venue": "NeurIPS",
+    "url": "https://arxiv.org/abs/2405.12981",
+    "topic": "architecture"
+  },
+  {
+    "id": "ainslie2023gqa",
+    "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+    "authors": "Ainslie et al.",
+    "year": 2023,
+    "venue": "EMNLP",
+    "url": "https://doi.org/10.18653/v1/2023.emnlp-main.298",
+    "topic": "architecture"
+  },
+  {
+    "id": "shazeer2019fastdecoding",
+    "title": "Fast Transformer Decoding: One Write-Head Is All You Need",
+    "authors": "Shazeer",
+    "year": 2019,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/1911.02150",
+    "topic": "architecture"
+  },
+  {
+    "id": "shazeer2017outrageously",
+    "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+    "authors": "Shazeer et al.",
+    "year": 2017,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/1701.06538",
+    "topic": "architecture"
+  },
+  {
+    "id": "ni2025supertiny",
+    "title": "From Large to Super-Tiny: End-to-End Optimization for Cost-Efficient LLMs",
+    "authors": "Ni et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2504.13471",
+    "topic": "data-distillation"
+  },
+  {
+    "id": "gu2024miniplm",
+    "title": "MiniPLM: Knowledge Distillation for Pre-Training Language Models",
+    "authors": "Gu et al.",
+    "year": 2025,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2410.17215",
+    "topic": "data-distillation"
+  },
+  {
+    "id": "nguyen2024culturax",
+    "title": "CulturaX: A cleaned, enormous, and multilingual dataset for large language models in 167 languages",
+    "authors": "Nguyen et al.",
+    "year": 2024,
+    "venue": "LREC-COLING",
+    "url": "https://arxiv.org/abs/2309.09400",
+    "topic": "data-distillation"
+  },
+  {
+    "id": "li2024dclm",
+    "title": "DataComp-LM: In Search of the Next Generation of Training Sets for Language Models",
+    "authors": "Li et al.",
+    "year": 2024,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/079017-0455",
+    "topic": "data-distillation"
+  },
+  {
+    "id": "gu2024minillm",
+    "title": "MiniLLM: Knowledge Distillation of Large Language Models",
+    "authors": "Gu et al.",
+    "year": 2024,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2306.08543",
+    "topic": "data-distillation"
+  },
+  {
+    "id": "yang2024s2l",
+    "title": "SmallToLarge (S2L): Scalable Data Selection for Fine-tuning Large Language Models by Summarizing Training Trajectories of Small Models",
+    "authors": "Yang et al.",
+    "year": 2024,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/079017-2655",
+    "topic": "data-distillation"
+  },
+  {
+    "id": "tirumala2023d4",
+    "title": "D4: Improving LLM Pretraining via Document De-Duplication and Diversification",
+    "authors": "Tirumala et al.",
+    "year": 2023,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/075280-2348",
+    "topic": "data-distillation"
+  },
+  {
+    "id": "laurenccon2022bigscience",
+    "title": "The BigScience ROOTS Corpus: A 1.6TB Composite Multilingual Dataset",
+    "authors": "Laurençon et al.",
+    "year": 2022,
+    "venue": "NeurIPS",
+    "url": "https://arxiv.org/abs/2303.03915",
+    "topic": "data-distillation"
+  },
+  {
+    "id": "hinton2015distilling",
+    "title": "Distilling the Knowledge in a Neural Network",
+    "authors": "Hinton et al.",
+    "year": 2015,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/1503.02531",
+    "topic": "data-distillation"
+  },
+  {
+    "id": "cai2025promptladder",
+    "title": "Prompt-Ladder: Memory-efficient prompt tuning for vision-language models on edge devices",
+    "authors": "Cai et al.",
+    "year": 2025,
+    "venue": "Pattern Recognition",
+    "url": "https://doi.org/10.1016/j.patcog.2025.111460",
+    "topic": "finetuning"
+  },
+  {
+    "id": "cheng2024adapting",
+    "title": "Adapting Large Language Models via Reading Comprehension",
+    "authors": "Cheng et al.",
+    "year": 2024,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2309.09530",
+    "topic": "finetuning"
+  },
+  {
+    "id": "liu2024dora",
+    "title": "DoRA: Weight-Decomposed Low-Rank Adaptation",
+    "authors": "Liu et al.",
+    "year": 2024,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2402.09353",
+    "topic": "finetuning"
+  },
+  {
+    "id": "zhao2024loraland",
+    "title": "LoRA Land: 310 Fine-tuned LLMs that Rival GPT-4, A Technical Report",
+    "authors": "Zhao et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2405.00732",
+    "topic": "finetuning"
+  },
+  {
+    "id": "peng2024pocketllm",
+    "title": "PocketLLM: Enabling On-Device Fine-Tuning for Personalized LLMs",
+    "authors": "Peng et al.",
+    "year": 2024,
+    "venue": "PrivateNLP",
+    "url": "https://doi.org/10.18653/v1/2024.privatenlp-1.10",
+    "topic": "finetuning"
+  },
+  {
+    "id": "zhang2023adalora",
+    "title": "Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning",
+    "authors": "Zhang et al.",
+    "year": 2023,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2303.10512",
+    "topic": "finetuning"
+  },
+  {
+    "id": "dettmers2023qlora",
+    "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "authors": "Dettmers et al.",
+    "year": 2023,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/075280-0441",
+    "topic": "finetuning"
+  },
+  {
+    "id": "hu2022lora",
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "authors": "Hu et al.",
+    "year": 2022,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2106.09685",
+    "topic": "finetuning"
+  },
+  {
+    "id": "liu2025spinquant",
+    "title": "SpinQuant: LLM Quantization with Learned Rotations",
+    "authors": "Liu et al.",
+    "year": 2025,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2405.16406",
+    "topic": "compression"
+  },
+  {
+    "id": "lin2024awq",
+    "title": "AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration",
+    "authors": "Lin et al.",
+    "year": 2024,
+    "venue": "MLSys",
+    "url": "https://doi.org/10.1145/3714983.3714987",
+    "topic": "compression"
+  },
+  {
+    "id": "gao2024displlm",
+    "title": "DISP-LLM: Dimension-Independent Structural Pruning for Large Language Models",
+    "authors": "Gao et al.",
+    "year": 2024,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/079017-2305",
+    "topic": "compression"
+  },
+  {
+    "id": "xiao2024streaming",
+    "title": "Efficient Streaming Language Models with Attention Sinks",
+    "authors": "Xiao et al.",
+    "year": 2024,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2309.17453",
+    "topic": "compression"
+  },
+  {
+    "id": "liu2024kivi",
+    "title": "KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache",
+    "authors": "Liu et al.",
+    "year": 2024,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2402.02750",
+    "topic": "compression"
+  },
+  {
+    "id": "tan2024mobilequant",
+    "title": "MobileQuant: Mobile-friendly Quantization for On-device Language Models",
+    "authors": "Tan et al.",
+    "year": 2024,
+    "venue": "Findings of EMNLP",
+    "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.570",
+    "topic": "compression"
+  },
+  {
+    "id": "frantar2023gptq",
+    "title": "OPTQ: Accurate Quantization for Generative Pre-trained Transformers",
+    "authors": "Frantar et al.",
+    "year": 2023,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2210.17323",
+    "topic": "compression"
+  },
+  {
+    "id": "wu2023int4",
+    "title": "Understanding INT4 Quantization for Language Models: Latency Speedup, Composability, and Failure Cases",
+    "authors": "Wu et al.",
+    "year": 2023,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2301.12017",
+    "topic": "compression"
+  },
+  {
+    "id": "mitra2026ssm",
+    "title": "Characterizing State Space Model and Hybrid Language Model Performance with Long Context",
+    "authors": "Mitra et al.",
+    "year": 2026,
+    "venue": "ISPASS",
+    "url": "https://doi.org/10.1109/ispass69572.2026.00013",
+    "topic": "edge"
+  },
+  {
+    "id": "taherin2026hydra",
+    "title": "Hydra: Phase-Aware Workload Characterization of LLM Inference across Edge SoC Generations, Backends, and Quantization Levels",
+    "authors": "Taherin et al.",
+    "year": 2026,
+    "venue": "IISWC",
+    "url": "https://doi.org/10.1109/iiswc71020.2026.00048",
+    "topic": "edge"
+  },
+  {
+    "id": "cai2026npu",
+    "title": "Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference",
+    "authors": "Cai et al.",
+    "year": 2026,
+    "venue": "POMACS",
+    "url": "https://doi.org/10.1145/3857370",
+    "topic": "edge"
+  },
+  {
+    "id": "huang2026mobilellmflash",
+    "title": "MobileLLM-Flash: Latency-Guided On-Device LLM Design for Industry Scale Deployment",
+    "authors": "Huang et al.",
+    "year": 2026,
+    "venue": "ACL",
+    "url": "https://doi.org/10.18653/v1/2026.acl-industry.51",
+    "topic": "edge"
+  },
+  {
+    "id": "xiao2026pockets",
+    "title": "Understanding Large Language Models in Your Pockets: Performance Study on COTS Mobile Devices",
+    "authors": "Xiao et al.",
+    "year": 2026,
+    "venue": "IEEE Transactions on Mobile Computing",
+    "url": "https://doi.org/10.1109/tmc.2026.3674827",
+    "topic": "edge"
+  },
+  {
+    "id": "chen2025heterollm",
+    "title": "Characterizing Mobile SoC for Accelerating Heterogeneous LLM Inference",
+    "authors": "Chen et al.",
+    "year": 2025,
+    "venue": "SOSP",
+    "url": "https://doi.org/10.1145/3731569.3764808",
+    "topic": "edge"
+  },
+  {
+    "id": "zhang2025dissecting",
+    "title": "Dissecting the Impact of Mobile DVFS Governors on LLM Inference Performance and Energy Efficiency",
+    "authors": "Zhang et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2507.02135",
+    "topic": "edge"
+  },
+  {
+    "id": "prieto2025edgeSLM",
+    "title": "Edge Deployment of Small Language Models, a Comprehensive Comparison of CPU, GPU and NPU Backends",
+    "authors": "Prieto and Abad",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2511.22334",
+    "topic": "edge"
+  },
+  {
+    "id": "kubwimana2025edgereasoning",
+    "title": "EdgeReasoning: Characterizing Reasoning LLM Deployment on Edge GPUs",
+    "authors": "Kubwimana and Huang",
+    "year": 2025,
+    "venue": "IISWC",
+    "url": "https://doi.org/10.1109/iiswc66894.2025.00018",
+    "topic": "edge"
+  },
+  {
+    "id": "xu2025llmNPU",
+    "title": "Fast On-device LLM Inference with NPUs",
+    "authors": "Xu et al.",
+    "year": 2025,
+    "venue": "ASPLOS",
+    "url": "https://doi.org/10.1145/3669940.3707239",
+    "topic": "edge"
+  },
+  {
+    "id": "li2025sled",
+    "title": "SLED: A Speculative LLM Decoding Framework for Efficient Edge Serving",
+    "authors": "Li et al.",
+    "year": 2025,
+    "venue": "SEC",
+    "url": "https://doi.org/10.1145/3769102.3770608",
+    "topic": "edge"
+  },
+  {
+    "id": "yu2024cambricon",
+    "title": "Cambricon-LLM: A Chiplet-Based Hybrid Architecture for On-Device Inference of 70B LLM",
+    "authors": "Yu et al.",
+    "year": 2024,
+    "venue": "MICRO",
+    "url": "https://doi.org/10.1109/MICRO61859.2024.00108",
+    "topic": "edge"
+  },
+  {
+    "id": "ding2024historicalCloud",
+    "title": "Enhancing On-Device LLM Inference with Historical Cloud-Based LLM Interactions",
+    "authors": "Ding et al.",
+    "year": 2024,
+    "venue": "KDD",
+    "url": "https://doi.org/10.1145/3637528.3671679",
+    "topic": "edge"
+  },
+  {
+    "id": "xue2024powerinfer2",
+    "title": "PowerInfer-2: Fast Large Language Model Inference on a Smartphone",
+    "authors": "Xue et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2406.06282",
+    "topic": "edge"
+  },
+  {
+    "id": "adecpilot2026",
+    "title": "Administrative Decentralization in Edge-Cloud Multi-Agent for Mobile Automation",
+    "authors": "Li et al.",
+    "year": 2026,
+    "venue": "ACM MM",
+    "url": "https://doi.org/10.1145/3767308.3836279",
+    "topic": "multimodal"
+  },
+  {
+    "id": "zheng2026roboecc",
+    "title": "RoboECC: Multi-Factor-Aware Edge-Cloud Collaborative Deployment for VLA Models",
+    "authors": "Zheng et al.",
+    "year": 2026,
+    "venue": "IJCNN",
+    "url": "https://doi.org/10.1109/IJCNN69854.2026.11729048",
+    "topic": "multimodal"
+  },
+  {
+    "id": "yang2025ferretuilite",
+    "title": "Ferret-UI Lite: Lessons from Building Small On-Device GUI Agents",
+    "authors": "Yang et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2509.26539",
+    "topic": "multimodal"
+  },
+  {
+    "id": "li2025madakv",
+    "title": "MadaKV: Adaptive Modality-Perception KV Cache Eviction for Efficient Multimodal Long-Context Inference",
+    "authors": "Li et al.",
+    "year": 2025,
+    "venue": "ACL",
+    "url": "https://doi.org/10.18653/v1/2025.acl-long.652",
+    "topic": "multimodal"
+  },
+  {
+    "id": "xu2025vlacache",
+    "title": "VLA-Cache: Efficient Vision-Language-Action Manipulation via Adaptive Token Caching",
+    "authors": "Xu et al.",
+    "year": 2025,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/085713-5484",
+    "topic": "multimodal"
+  },
+  {
+    "id": "chen2024fastv",
+    "title": "An Image is Worth 1/2 Tokens After Layer 2: Plug-and-Play Inference Acceleration for Large Vision-Language Models",
+    "authors": "Chen et al.",
+    "year": 2024,
+    "venue": "ECCV",
+    "url": "https://doi.org/10.1007/978-3-031-73004-7_2",
+    "topic": "multimodal"
+  },
+  {
+    "id": "chen2024datashunt",
+    "title": "Improving Large Models with Small Models: Lower Costs and Better Performance",
+    "authors": "Chen et al.",
+    "year": 2026,
+    "venue": "Neural Networks",
+    "url": "https://doi.org/10.1016/j.neunet.2025.108276",
+    "topic": "routing"
+  },
+  {
+    "id": "ding2025bestroute",
+    "title": "BEST-Route: Adaptive LLM Routing with Test-Time Optimal Compute",
+    "authors": "Ding et al.",
+    "year": 2025,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2506.22716",
+    "topic": "routing"
+  },
+  {
+    "id": "narayan2025minions",
+    "title": "Cost-efficient Collaboration between On-device and Cloud Language Models",
+    "authors": "Narayan et al.",
+    "year": 2025,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2502.15964",
+    "topic": "routing"
+  },
+  {
+    "id": "shao2025dot",
+    "title": "Division-of-Thoughts: Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents",
+    "authors": "Shao et al.",
+    "year": 2025,
+    "venue": "WWW",
+    "url": "https://doi.org/10.1145/3696410.3714765",
+    "topic": "routing"
+  },
+  {
+    "id": "gondara2025elm",
+    "title": "ELM: A Hybrid Ensemble of Language Models for Automated Tumor Group Classification in Population-Based Cancer Registries",
+    "authors": "Gondara et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2503.21800",
+    "topic": "routing"
+  },
+  {
+    "id": "shafran2025rerouting",
+    "title": "Rerouting LLM Routers",
+    "authors": "Shafran et al.",
+    "year": 2025,
+    "venue": "COLM",
+    "url": "https://doi.org/10.52202/087201-0143",
+    "topic": "routing"
+  },
+  {
+    "id": "ong2025routellm",
+    "title": "RouteLLM: Learning to Route LLMs from Preference Data",
+    "authors": "Ong et al.",
+    "year": 2025,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2406.18665",
+    "topic": "routing"
+  },
+  {
+    "id": "aggarwal2024automix",
+    "title": "AutoMix: Automatically Mixing Language Models",
+    "authors": "Aggarwal et al.",
+    "year": 2024,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/079017-4164",
+    "topic": "routing"
+  },
+  {
+    "id": "fan2024nl2sql",
+    "title": "Combining Small Language Models and Large Language Models for Zero-Shot NL2SQL",
+    "authors": "Fan et al.",
+    "year": 2024,
+    "venue": "PVLDB",
+    "url": "https://doi.org/10.14778/3681954.3681960",
+    "topic": "routing"
+  },
+  {
+    "id": "chen2024frugalgpt",
+    "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+    "authors": "Chen et al.",
+    "year": 2024,
+    "venue": "Transactions on Machine Learning Research",
+    "url": "https://arxiv.org/abs/2305.05176",
+    "topic": "routing"
+  },
+  {
+    "id": "ding2024hybrid",
+    "title": "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+    "authors": "Ding et al.",
+    "year": 2024,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2404.14618",
+    "topic": "routing"
+  },
+  {
+    "id": "shen2024alphaumi",
+    "title": "Small LLMs Are Weak Tool Learners: A Multi-LLM Agent",
+    "authors": "Shen et al.",
+    "year": 2024,
+    "venue": "EMNLP",
+    "url": "https://doi.org/10.18653/v1/2024.emnlp-main.929",
+    "topic": "routing"
+  },
+  {
+    "id": "ma2023filter",
+    "title": "Large Language Model Is Not a Good Few-shot Information Extractor, but a Good Reranker for Hard Samples!",
+    "authors": "Ma et al.",
+    "year": 2023,
+    "venue": "Findings of EMNLP",
+    "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.710",
+    "topic": "routing"
+  },
+  {
+    "id": "li2026e2sci",
+    "title": "E^2-SCI: Elastic Edge–Cloud Speculative Decoding via Credit Inertia",
+    "authors": "Li et al.",
+    "year": 2026,
+    "venue": "CVPR",
+    "url": "https://doi.org/10.1109/CVPR54509.2026.01209",
+    "topic": "speculative"
+  },
+  {
+    "id": "li2026flexspec",
+    "title": "FlexSpec: Frozen Drafts Meet Evolving Targets in Edge-Cloud Collaborative LLM Speculative Decoding",
+    "authors": "Li et al.",
+    "year": 2026,
+    "venue": "IEEE Transactions on Mobile Computing",
+    "url": "https://doi.org/10.1109/TMC.2026.3683574",
+    "topic": "speculative"
+  },
+  {
+    "id": "wang2026mentorcollab",
+    "title": "MentorCollab: Large-to-Small Inference-Time Mentorship for Concise Reasoning in Language Models",
+    "authors": "Wang et al.",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2602.05307",
+    "topic": "speculative"
+  },
+  {
+    "id": "huang2026relayllm",
+    "title": "RelayLLM: Efficient Reasoning via Collaborative Decoding",
+    "authors": "Huang et al.",
+    "year": 2026,
+    "venue": "Findings of EMNLP",
+    "url": "https://doi.org/10.18653/2026.findings-emnlp.524",
+    "topic": "speculative"
+  },
+  {
+    "id": "wu2026rethinking",
+    "title": "Rethinking Edge-Device Collaborative LLM Inference for 6G AI Edge: An Empirical Evaluation",
+    "authors": "Wu et al.",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2611.27994",
+    "topic": "speculative"
+  },
+  {
+    "id": "jain2026specrelay",
+    "title": "SpecRelay: Amortize or Avoid the Round Trip in Edge-Cloud Speculative Decoding",
+    "authors": "Jain et al.",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2611.18963",
+    "topic": "speculative"
+  },
+  {
+    "id": "lyu2026distance",
+    "title": "Speculation at a Distance: Where Edge-Cloud Speculative Decoding Actually Pays Off",
+    "authors": "Lyu et al.",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2606.25091",
+    "topic": "speculative"
+  },
+  {
+    "id": "do2026unispec",
+    "title": "UniSpec: Training-Free Speculative Decoding for Robust LLM Acceleration Across Languages and Hardware",
+    "authors": "Do et al.",
+    "year": 2026,
+    "venue": "ACL",
+    "url": "https://doi.org/10.18653/v1/2026.acl-long.285",
+    "topic": "speculative"
+  },
+  {
+    "id": "zheng2025citer",
+    "title": "CITER: Collaborative Inference for Efficient Large Language Model Decoding with Token-Level Routing",
+    "authors": "Zheng et al.",
+    "year": 2025,
+    "venue": "COLM",
+    "url": "https://doi.org/10.52202/087201-0122",
+    "topic": "speculative"
+  },
+  {
+    "id": "ning2025dssd",
+    "title": "DSSD: Efficient Edge-Device LLM Deployment and Collaborative Inference via Distributed Split Speculative Decoding",
+    "authors": "Ning et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2507.12000",
+    "topic": "speculative"
+  },
+  {
+    "id": "park2025specedge",
+    "title": "SpecEdge: Scalable Edge-Assisted Serving Framework for Interactive LLMs",
+    "authors": "Park et al.",
+    "year": 2025,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/085713-3101",
+    "topic": "speculative"
+  },
+  {
+    "id": "oh2025uncertainty",
+    "title": "Uncertainty-Aware Hybrid Inference with On-Device Small and Remote Large Language Models",
+    "authors": "Oh et al.",
+    "year": 2025,
+    "venue": "ICMLCN",
+    "url": "https://doi.org/10.1109/ICMLCN64995.2025.11140540",
+    "topic": "speculative"
+  },
+  {
+    "id": "zhang2024fast",
+    "title": "Fast and slow generating: An empirical study on large and small language models collaborative decoding",
+    "authors": "Zhang et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2406.12295",
+    "topic": "speculative"
+  },
+  {
+    "id": "liu2024proxy",
+    "title": "Tuning Language Models by Proxy",
+    "authors": "Liu et al.",
+    "year": 2024,
+    "venue": "COLM",
+    "url": "https://doi.org/10.52202/087200-0094",
+    "topic": "speculative"
+  },
+  {
+    "id": "leviathan2023fast",
+    "title": "Fast Inference from Transformers via Speculative Decoding",
+    "authors": "Leviathan et al.",
+    "year": 2023,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2211.17192",
+    "topic": "speculative"
+  },
+  {
+    "id": "zhan2025prism",
+    "title": "PRISM: Privacy-Aware Routing for Adaptive Cloud–Edge LLM Inference via Semantic Sketch Collaboration",
+    "authors": "Zhan et al.",
+    "year": 2026,
+    "venue": "AAAI",
+    "url": "https://doi.org/10.1609/aaai.v40i33.40041",
+    "topic": "privacy-training"
+  },
+  {
+    "id": "liu2025structure",
+    "title": "A Structure-Agnostic Co-Tuning Framework for LLMs and SLMs in Cloud-Edge Systems",
+    "authors": "Liu et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2511.11678",
+    "topic": "privacy-training"
+  },
+  {
+    "id": "siyan2025papillon",
+    "title": "PAPILLON: Privacy Preservation from Internet-based and Local Language Model Ensembles",
+    "authors": "Siyan et al.",
+    "year": 2025,
+    "venue": "NAACL",
+    "url": "https://doi.org/10.18653/v1/2025.naacl-long.173",
+    "topic": "privacy-training"
+  },
+  {
+    "id": "mitchell2024eft",
+    "title": "An Emulator for Fine-Tuning Large Language Models Using Small Language Models",
+    "authors": "Mitchell et al.",
+    "year": 2024,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2310.12962",
+    "topic": "privacy-training"
+  },
+  {
+    "id": "zhang2024cogenesis",
+    "title": "CoGenesis: A Framework Collaborating Large and Small Language Models for Secure Context-Aware Instruction Following",
+    "authors": "Zhang et al.",
+    "year": 2024,
+    "venue": "ACL",
+    "url": "https://doi.org/10.18653/v1/2024.acl-long.235",
+    "topic": "privacy-training"
+  },
+  {
+    "id": "deng2023mutual",
+    "title": "Mutual Enhancement of Large and Small Language Models with Cross-Silo Knowledge Transfer",
+    "authors": "Deng et al.",
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2312.05842",
+    "topic": "privacy-training"
+  },
+  {
+    "id": "pramod2026efficiency",
+    "title": "Efficiency Measured in English: Tokeniser Coverage Bounds Small Language Models on Indic Scripts",
+    "authors": "Pramod",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2610.24818",
+    "topic": "multilingual"
+  },
+  {
+    "id": "rana2025indicsupertokenizer",
+    "title": "MUTANT: A Recipe for Multilingual Tokenizer Design",
+    "authors": "Rana et al.",
+    "year": 2026,
+    "venue": "ACL",
+    "url": "https://doi.org/10.18653/v1/2026.acl-long.2146",
+    "topic": "multilingual"
+  },
+  {
+    "id": "paudel2026curse",
+    "title": "Speculative Decoding and the Curse of Multilinguality",
+    "authors": "Paudel et al.",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2605.30580",
+    "topic": "multilingual"
+  },
+  {
+    "id": "soualhi2026tax",
+    "title": "The Multilingual Quantization Tax: Structural Collapse and Typological Fragility in Edge SLMs",
+    "authors": "Soualhi",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2608.09941",
+    "topic": "multilingual"
+  },
+  {
+    "id": "thangaraj2024crosslingualtransfer",
+    "title": "Cross-lingual Transfer of Multilingual Models on Low Resource African Languages",
+    "authors": "Thangaraj et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2409.10965",
+    "topic": "multilingual"
+  },
+  {
+    "id": "marchisio2024quantization",
+    "title": "How Does Quantization Affect Multilingual LLMs?",
+    "authors": "Marchisio et al.",
+    "year": 2024,
+    "venue": "Findings of EMNLP",
+    "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.935",
+    "topic": "multilingual"
+  },
+  {
+    "id": "ahia2024magnet",
+    "title": "MAGNET: Improving the Multilingual Fairness of Language Models with Adaptive Gradient-Based Tokenization",
+    "authors": "Ahia et al.",
+    "year": 2024,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/079017-1514",
+    "topic": "multilingual"
+  },
+  {
+    "id": "dang2024rlhfmultilingual",
+    "title": "RLHF Can Speak Many Languages: Unlocking Multilingual Preference Optimization for LLMs",
+    "authors": "Dang et al.",
+    "year": 2024,
+    "venue": "EMNLP",
+    "url": "https://doi.org/10.18653/v1/2024.emnlp-main.729",
+    "topic": "multilingual"
+  },
+  {
+    "id": "qin2023crosslingualprompting",
+    "title": "Cross-lingual Prompting: Improving Zero-shot Chain-of-Thought Reasoning across Languages",
+    "authors": "Qin et al.",
+    "year": 2023,
+    "venue": "EMNLP",
+    "url": "https://doi.org/10.18653/v1/2023.emnlp-main.163",
+    "topic": "multilingual"
+  },
+  {
+    "id": "nllb2022",
+    "title": "No Language Left Behind: Scaling Human-Centered Machine Translation",
+    "authors": "NLLB Team et al.",
+    "year": 2022,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2207.04672",
+    "topic": "multilingual"
+  },
+  {
+    "id": "mohammadshahi2022forget",
+    "title": "What Do Compressed Multilingual Machine Translation Models Forget?",
+    "authors": "Mohammadshahi et al.",
+    "year": 2022,
+    "venue": "Findings of EMNLP",
+    "url": "https://doi.org/10.18653/v1/2022.findings-emnlp.317",
+    "topic": "multilingual"
+  },
+  {
+    "id": "lin2026trustslm",
+    "title": "Benchmarking Trustworthiness of SLMs: Pre-trained vs. Compressed",
+    "authors": "Lin et al.",
+    "year": 2026,
+    "venue": "IJCNN",
+    "url": "https://doi.org/10.1109/IJCNN69854.2026.11729333",
+    "topic": "trust"
+  },
+  {
+    "id": "manduru2026vacuous",
+    "title": "Beyond Bias Scores: Unmasking Vacuous Neutrality in Small Language Models",
+    "authors": "Manduru and Domeniconi",
+    "year": 2026,
+    "venue": "EACL",
+    "url": "https://doi.org/10.18653/v1/2026.eacl-srw.52",
+    "topic": "trust"
+  },
+  {
+    "id": "sasi2026bits",
+    "title": "Bits and Memories: Measuring Verbatim Extraction Across LLM Quantization",
+    "authors": "Sasi",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2607.25451",
+    "topic": "trust"
+  },
+  {
+    "id": "wang2026jailbreakslm",
+    "title": "Can Small Language Models Reliably Resist Jailbreak Attacks? A Comprehensive Evaluation",
+    "authors": "Wang et al.",
+    "year": 2026,
+    "venue": "CCS",
+    "url": "https://doi.org/10.1145/3830454.3832612",
+    "topic": "trust"
+  },
+  {
+    "id": "mittal2026detectors",
+    "title": "Does the Ranking Hold? A Practitioner-Facing Audit of Hallucination Detectors on Small, Quantized, On-Device LLMs",
+    "authors": "Mittal and Mittal",
+    "year": 2026,
+    "venue": "FRUCT",
+    "url": "https://doi.org/10.23919/FRUCT72713.2026.11787780",
+    "topic": "trust"
+  },
+  {
+    "id": "pattnayak2026indicsafe",
+    "title": "IndicSafe: A Benchmark for Evaluating Multilingual LLM Safety in South Asia",
+    "authors": "Pattnayak et al.",
+    "year": 2026,
+    "venue": "Findings of EMNLP",
+    "url": "https://doi.org/10.18653/2026.findings-emnlp.2135",
+    "topic": "trust"
+  },
+  {
+    "id": "abbas2026artifacts",
+    "title": "Measurement Artifacts in Trustworthiness Evaluations of Quantized Small Language Models",
+    "authors": "Abbas et al.",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2611.32848",
+    "topic": "trust"
+  },
+  {
+    "id": "paramkusham2026adaptation",
+    "title": "Trustworthiness Costs of Domain Adaptation in Small Language Models: A Cross-Architecture Empirical Study",
+    "authors": "Paramkusham",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2608.00042",
+    "topic": "trust"
+  },
+  {
+    "id": "yi2025tip",
+    "title": "Beyond the Tip of Efficiency: Uncovering the Submerged Threats of Jailbreak Attacks in Small Language Models",
+    "authors": "Yi et al.",
+    "year": 2025,
+    "venue": "Findings of ACL",
+    "url": "https://doi.org/10.18653/v1/2025.findings-acl.885",
+    "topic": "trust"
+  },
+  {
+    "id": "zhang2025unlearning",
+    "title": "Catastrophic Failure of LLM Unlearning via Quantization",
+    "authors": "Zhang et al.",
+    "year": 2025,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2410.16454",
+    "topic": "trust"
+  },
+  {
+    "id": "bang2025hallulens",
+    "title": "HalluLens: LLM Hallucination Benchmark",
+    "authors": "Bang et al.",
+    "year": 2025,
+    "venue": "ACL",
+    "url": "https://doi.org/10.18653/v1/2025.acl-long.1176",
+    "topic": "trust"
+  },
+  {
+    "id": "obaidulislam2025hallucinate",
+    "title": "How Much Do LLMs Hallucinate across Languages? On Realistic Multilingual Estimation of LLM Hallucination",
+    "authors": "Obaid ul Islam et al.",
+    "year": 2025,
+    "venue": "EMNLP",
+    "url": "https://arxiv.org/abs/2502.12769",
+    "topic": "trust"
+  },
+  {
+    "id": "tong2025qmul",
+    "title": "Robust Machine Unlearning for Quantized Neural Networks via Adaptive Gradient Reweighting with Similar Labels",
+    "authors": "Tong et al.",
+    "year": 2025,
+    "venue": "ICCV",
+    "url": "https://doi.org/10.1109/ICCV51701.2025.01916",
+    "topic": "trust"
+  },
+  {
+    "id": "wang2024alllanguages",
+    "title": "All Languages Matter: On the Multilingual Safety of LLMs",
+    "authors": "Wang et al.",
+    "year": 2024,
+    "venue": "Findings of ACL",
+    "url": "https://doi.org/10.18653/v1/2024.findings-acl.349",
+    "topic": "trust"
+  },
+  {
+    "id": "xu2024perplexity",
+    "title": "Beyond Perplexity: Multi-dimensional Safety Evaluation of LLM Compression",
+    "authors": "Xu et al.",
+    "year": 2024,
+    "venue": "Findings of EMNLP",
+    "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.901",
+    "topic": "trust"
+  },
+  {
+    "id": "nakka2024mobileai",
+    "title": "Could Mobile AI be Exploited?: Understanding the Exploitations of Trust and Ethics Gap in On-Device Small Language Models",
+    "authors": "Nakka et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2406.05364",
+    "topic": "trust"
+  },
+  {
+    "id": "hong2024decoding",
+    "title": "Decoding Compressed Trust: Scrutinizing the Trustworthiness of Efficient LLMs Under Compression",
+    "authors": "Hong et al.",
+    "year": 2024,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2403.15447",
+    "topic": "trust"
+  },
+  {
+    "id": "egashira2024exploiting",
+    "title": "Exploiting LLM Quantization",
+    "authors": "Egashira et al.",
+    "year": 2024,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/079017-1319",
+    "topic": "trust"
+  },
+  {
+    "id": "neplenbroek2024mbbq",
+    "title": "MBBQ: A Dataset for Cross-Lingual Comparison of Stereotypes in Generative LLMs",
+    "authors": "Neplenbroek et al.",
+    "year": 2024,
+    "venue": "COLM",
+    "url": "https://doi.org/10.52202/087200-0107",
+    "topic": "trust"
+  },
+  {
+    "id": "zhu2023calibration",
+    "title": "On the Calibration of Large Language Models and Alignment",
+    "authors": "Zhu et al.",
+    "year": 2023,
+    "venue": "Findings of EMNLP",
+    "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.654",
+    "topic": "trust"
+  },
+  {
+    "id": "goncalves2023compression",
+    "title": "Understanding the Effect of Model Compression on Social Bias in Large Language Models",
+    "authors": "Gonçalves and Strubell",
+    "year": 2023,
+    "venue": "EMNLP",
+    "url": "https://arxiv.org/abs/2312.05662",
+    "topic": "trust"
+  },
+  {
+    "id": "mallen2023trust",
+    "title": "When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories",
+    "authors": "Mallen et al.",
+    "year": 2023,
+    "venue": "ACL",
+    "url": "https://doi.org/10.18653/v1/2023.acl-long.546",
+    "topic": "trust"
+  },
+  {
+    "id": "jiang2025meds3",
+    "title": "MedS^3: Towards Medical Slow Thinking with Self-Evolved Soft Dual-sided Process Supervision",
+    "authors": "Jiang et al.",
+    "year": 2026,
+    "venue": "AAAI",
+    "url": "https://doi.org/10.1609/aaai.v40i37.40395",
+    "topic": "healthcare"
+  },
+  {
+    "id": "arasum_medical",
+    "title": "Democratizing cost-effective, agentic artificial intelligence to multilingual medical summarization through knowledge distillation",
+    "authors": "Lee et al.",
+    "year": 2025,
+    "venue": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-025-10451-x",
+    "topic": "healthcare"
+  },
+  {
+    "id": "sellergren2025medgemma",
+    "title": "MedGemma Technical Report",
+    "authors": "Sellergren et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2507.05201",
+    "topic": "healthcare"
+  },
+  {
+    "id": "xie2024me",
+    "title": "Medical foundation large language models for comprehensive text analysis and beyond",
+    "authors": "Xie et al.",
+    "year": 2025,
+    "venue": "npj Digital Medicine",
+    "url": "https://doi.org/10.1038/s41746-025-01533-1",
+    "topic": "healthcare"
+  },
+  {
+    "id": "gondara2025small",
+    "title": "Small or Large? Zero-Shot or Finetuned? Guiding Language Model Choice for Specialized Applications in Healthcare",
+    "authors": "Gondara et al.",
+    "year": 2025,
+    "venue": "Machine Learning and Knowledge Extraction",
+    "url": "https://doi.org/10.3390/make7040121",
+    "topic": "healthcare"
+  },
+  {
+    "id": "chen2025huatuogpto1",
+    "title": "Towards Medical Complex Reasoning with LLMs through Medical Verifiable Problems",
+    "authors": "Chen et al.",
+    "year": 2025,
+    "venue": "Findings of ACL",
+    "url": "https://doi.org/10.18653/v1/2025.findings-acl.751",
+    "topic": "healthcare"
+  },
+  {
+    "id": "wang2024apollo",
+    "title": "Apollo: A Lightweight Multilingual Medical LLM towards Democratizing Medical AI to 6B People",
+    "authors": "Wang et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2403.03640",
+    "topic": "healthcare"
+  },
+  {
+    "id": "bolton2024biomedlm",
+    "title": "BioMedLM: A 2.7B Parameter Language Model Trained On Biomedical Text",
+    "authors": "Bolton et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2403.18421",
+    "topic": "healthcare"
+  },
+  {
+    "id": "labrak2024biomistral",
+    "title": "BioMistral: A Collection of Open-Source Pretrained Large Language Models for Medical Domains",
+    "authors": "Labrak et al.",
+    "year": 2024,
+    "venue": "Findings of ACL",
+    "url": "https://doi.org/10.18653/v1/2024.findings-acl.348",
+    "topic": "healthcare"
+  },
+  {
+    "id": "rahman2024generalization",
+    "title": "Generalization in Healthcare AI: Evaluation of a Clinical Large Language Model",
+    "authors": "Rahman et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2402.10965",
+    "topic": "healthcare"
+  },
+  {
+    "id": "jeong2024medical",
+    "title": "Medical Adaptation of Large Language and Vision-Language Models: Are We Making Progress?",
+    "authors": "Jeong et al.",
+    "year": 2024,
+    "venue": "EMNLP",
+    "url": "https://doi.org/10.18653/v1/2024.emnlp-main.677",
+    "topic": "healthcare"
+  },
+  {
+    "id": "yang2024mentallama",
+    "title": "MentaLLaMA: Interpretable Mental Health Analysis on Social Media with Large Language Models",
+    "authors": "Yang et al.",
+    "year": 2024,
+    "venue": "WWW",
+    "url": "https://doi.org/10.1145/3589334.3648137",
+    "topic": "healthcare"
+  },
+  {
+    "id": "wu2024pmcllama",
+    "title": "PMC-LLaMA: Toward Building Open-Source Language Models for Medicine",
+    "authors": "Wu et al.",
+    "year": 2024,
+    "venue": "JAMIA",
+    "url": "https://doi.org/10.1093/jamia/ocae045",
+    "topic": "healthcare"
+  },
+  {
+    "id": "griewing2024proof",
+    "title": "Proof-of-concept study of a small language model chatbot for breast cancer decision support–a transparent, source-controlled, explainable and data-secure approach",
+    "authors": "Griewing et al.",
+    "year": 2024,
+    "venue": "Journal of Cancer Research and Clinical Oncology",
+    "url": "https://doi.org/10.1007/s00432-024-05964-3",
+    "topic": "healthcare"
+  },
+  {
+    "id": "chen2023meditron",
+    "title": "MEDITRON-70B: Scaling Medical Pretraining for Large Language Models",
+    "authors": "Chen et al.",
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2311.16079",
+    "topic": "healthcare"
+  },
+  {
+    "id": "rieke2020federated",
+    "title": "The future of digital health with federated learning",
+    "authors": "Rieke et al.",
+    "year": 2020,
+    "venue": "npj Digital Medicine",
+    "url": "https://doi.org/10.1038/s41746-020-00323-1",
+    "topic": "healthcare"
+  },
+  {
+    "id": "nguyen2025can",
+    "title": "Can Small Language Models Handle Vietnamese Legal Reasoning? Insights from Multi-Task Evaluation",
+    "authors": "Nguyen et al.",
+    "year": 2025,
+    "venue": "VLSP",
+    "url": "https://aclanthology.org/2025.vlsp-1.23/",
+    "topic": "law-finance"
+  },
+  {
+    "id": "zupan2025developing",
+    "title": "Developing an Accounting Virtual Assistant Through Supervised Fine-Tuning (SFT) of a Small Language Model (SLM)",
+    "authors": "Zupan",
+    "year": 2025,
+    "venue": "Intelligent Systems in Accounting, Finance and Management",
+    "url": "https://doi.org/10.1002/isaf.70011",
+    "topic": "law-finance"
+  },
+  {
+    "id": "liu2025finr1",
+    "title": "Fin-R1: A Large Language Model for Financial Reasoning through Reinforcement Learning",
+    "authors": "Liu et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2503.16252",
+    "topic": "law-finance"
+  },
+  {
+    "id": "fei2024internlmlaw",
+    "title": "InternLM-Law: An Open-Sourced Chinese Legal Large Language Model",
+    "authors": "Fei et al.",
+    "year": 2025,
+    "venue": "COLING",
+    "url": "https://arxiv.org/abs/2406.14887",
+    "topic": "law-finance"
+  },
+  {
+    "id": "team2025tailoring",
+    "title": "Tailoring AI for Turkish Law: Domain-Specific Fine-Tuning of Small Language Models for Legal Expertise",
+    "authors": "New Mind AI Team",
+    "year": 2025,
+    "venue": "Procedia Computer Science",
+    "url": "https://doi.org/10.1016/j.procs.2025.08.239",
+    "topic": "law-finance"
+  },
+  {
+    "id": "bhatia2024fintral",
+    "title": "FinTral: A Family of GPT-4 Level Multimodal Financial Large Language Models",
+    "authors": "Bhatia et al.",
+    "year": 2024,
+    "venue": "Findings of ACL",
+    "url": "https://doi.org/10.18653/v1/2024.findings-acl.774",
+    "topic": "law-finance"
+  },
+  {
+    "id": "multilegalpile",
+    "title": "MultiLegalPile: A 689GB Multilingual Legal Corpus",
+    "authors": "Niklaus et al.",
+    "year": 2024,
+    "venue": "ACL",
+    "url": "https://doi.org/10.18653/v1/2024.acl-long.805",
+    "topic": "law-finance"
+  },
+  {
+    "id": "colombo2024saullm",
+    "title": "SaulLM-7B: A pioneering Large Language Model for Law",
+    "authors": "Colombo et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2403.03883",
+    "topic": "law-finance"
+  },
+  {
+    "id": "wang2023fingptbench",
+    "title": "FinGPT: Instruction Tuning Benchmark for Open-Source Large Language Models in Financial Datasets",
+    "authors": "Wang et al.",
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2310.04793",
+    "topic": "law-finance"
+  },
+  {
+    "id": "xie2023pixiu",
+    "title": "PIXIU: A Comprehensive Benchmark, Instruction Dataset and Large Language Model for Finance",
+    "authors": "Xie et al.",
+    "year": 2023,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/075280-1454",
+    "topic": "law-finance"
+  },
+  {
+    "id": "maatouk2024tele",
+    "title": "Tele-LLMs: A Series of Specialized Large Language Models for Telecommunications",
+    "authors": "Maatouk et al.",
+    "year": 2026,
+    "venue": "IEEE Access",
+    "url": "https://doi.org/10.1109/ACCESS.2026.3698683",
+    "topic": "education-science"
+  },
+  {
+    "id": "dinucujianu2025problem",
+    "title": "From Problem-Solving to Teaching Problem-Solving: Aligning LLMs with Pedagogy using Reinforcement Learning",
+    "authors": "Dinucu-Jianu et al.",
+    "year": 2025,
+    "venue": "EMNLP",
+    "url": "https://doi.org/10.18653/v1/2025.emnlp-main.15",
+    "topic": "education-science"
+  },
+  {
+    "id": "kassianik2025foundation",
+    "title": "Llama-3.1-FoundationAI-SecurityLLM-Base-8B Technical Report",
+    "authors": "Kassianik et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2504.21039",
+    "topic": "education-science"
+  },
+  {
+    "id": "wei2025small",
+    "title": "Small but Significant: On the Promise of Small Language Models for Accessible AIED",
+    "authors": "Wei et al.",
+    "year": 2025,
+    "venue": "International Conference on Computers in Education",
+    "url": "https://doi.org/10.58459/icce.2025.5934",
+    "topic": "education-science"
+  },
+  {
+    "id": "hevia2025tutor",
+    "title": "Towards an Efficient, Customizable, and Accessible AI Tutor",
+    "authors": "Hevia et al.",
+    "year": 2025,
+    "venue": "Innovation and Responsibility in AI-Supported Education Workshop",
+    "url": "https://arxiv.org/abs/2510.06255",
+    "topic": "education-science"
+  },
+  {
+    "id": "scarlatos2025training",
+    "title": "Training LLM-based Tutors to Improve Student Learning Outcomes in Dialogues",
+    "authors": "Scarlatos et al.",
+    "year": 2025,
+    "venue": "Artificial Intelligence in Education",
+    "url": "https://doi.org/10.1007/978-3-031-98414-3_18",
+    "topic": "education-science"
+  },
+  {
+    "id": "zhang2024chemllm",
+    "title": "ChemLLM: A Chemical Large Language Model",
+    "authors": "Zhang et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2402.06852",
+    "topic": "education-science"
+  },
+  {
+    "id": "thulke2024climategpt",
+    "title": "ClimateGPT: Towards AI Synthesizing Interdisciplinary Research on Climate Change",
+    "authors": "Thulke et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2401.09646",
+    "topic": "education-science"
+  },
+  {
+    "id": "shao2024deepseekmath",
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "authors": "Shao et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2402.03300",
+    "topic": "education-science"
+  },
+  {
+    "id": "deng2024k2",
+    "title": "K2: A Foundation Language Model for Geoscience Knowledge Understanding and Utilization",
+    "authors": "Deng et al.",
+    "year": 2024,
+    "venue": "WSDM",
+    "url": "https://doi.org/10.1145/3616855.3635772",
+    "topic": "education-science"
+  },
+  {
+    "id": "yu2024llasmol",
+    "title": "LlaSMol: Advancing Large Language Models for Chemistry with a Large-Scale, Comprehensive, High-Quality Instruction Tuning Dataset",
+    "authors": "Yu et al.",
+    "year": 2024,
+    "venue": "COLM",
+    "url": "https://doi.org/10.52202/087200-0003",
+    "topic": "education-science"
+  },
+  {
+    "id": "azerbayev2024llemma",
+    "title": "Llemma: An Open Language Model For Mathematics",
+    "authors": "Azerbayev et al.",
+    "year": 2024,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2310.10631",
+    "topic": "education-science"
+  },
+  {
+    "id": "liu2024rtlcoder",
+    "title": "RTLCoder: Outperforming GPT-3.5 in Design RTL Generation with Our Open-Source Dataset and Lightweight Solution",
+    "authors": "Liu et al.",
+    "year": 2024,
+    "venue": "LAD",
+    "url": "https://doi.org/10.1109/LAD62341.2024.10691788",
+    "topic": "education-science"
+  },
+  {
+    "id": "jeanquartier2026assessing",
+    "title": "Assessing the Carbon Footprint of Language Models: Towards Sustainability in AI",
+    "authors": "Jeanquartier et al.",
+    "year": 2026,
+    "venue": "Resources, Conservation and Recycling",
+    "url": "https://doi.org/10.1016/j.resconrec.2025.108670",
+    "topic": "sustainability"
+  },
+  {
+    "id": "oviedo2026energy",
+    "title": "Energy Use of AI Inference, Efficiency Pathways, and Test-Time Scaling",
+    "authors": "Oviedo et al.",
+    "year": 2026,
+    "venue": "Joule",
+    "url": "https://doi.org/10.1016/j.joule.2026.102430",
+    "topic": "sustainability"
+  },
+  {
+    "id": "orru2025small",
+    "title": "Small Data AI as a More Sustainable Next-Wave AI? Exploring a Potential Sociotechnical Shift Away from the Voracity of Big Data",
+    "authors": "Orrù",
+    "year": 2026,
+    "venue": "AI & Society",
+    "url": "https://doi.org/10.1007/s00146-025-02608-z",
+    "topic": "sustainability"
+  },
+  {
+    "id": "ehsani2026sustainability",
+    "title": "Sustainability Is Not Linear: Quantifying Performance, Energy, and Privacy Trade-offs in On-Device Intelligence",
+    "authors": "Ehsani et al.",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2603.26603",
+    "topic": "sustainability"
+  },
+  {
+    "id": "guegain2026battery",
+    "title": "The Battery Price of Edge AI: A Study of the Environmental Impact of LLM Inference on Mobile Devices",
+    "authors": "Guégain and Coignion",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2609.11940",
+    "topic": "sustainability"
+  },
+  {
+    "id": "garg2025emissions",
+    "title": "Emissions and Performance Trade-off Between Small and Large Language Models",
+    "authors": "Garg et al.",
+    "year": 2025,
+    "venue": "FLLM",
+    "url": "https://doi.org/10.1109/FLLM67465.2025.11391221",
+    "topic": "sustainability"
+  },
+  {
+    "id": "luccioni2025rebound",
+    "title": "From Efficiency Gains to Rebound Effects: The Problem of Jevons' Paradox in AI's Polarized Environmental Debate",
+    "authors": "Luccioni et al.",
+    "year": 2025,
+    "venue": "FAccT",
+    "url": "https://doi.org/10.1145/3715275.3732007",
+    "topic": "sustainability"
+  },
+  {
+    "id": "de2025green",
+    "title": "Green Prompt Engineering: Investigating the Energy Impact of Prompt Design in Software Engineering",
+    "authors": "De Martino et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2509.22320",
+    "topic": "sustainability"
+  },
+  {
+    "id": "morrison2025holistically",
+    "title": "Holistically Evaluating the Environmental Impact of Creating Language Models",
+    "authors": "Morrison et al.",
+    "year": 2025,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2503.05804",
+    "topic": "sustainability"
+  },
+  {
+    "id": "elsworth2025measuring",
+    "title": "Measuring the environmental impact of delivering AI at Google Scale",
+    "authors": "Elsworth et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2508.15734",
+    "topic": "sustainability"
+  },
+  {
+    "id": "husom2025sustainable",
+    "title": "Sustainable LLM Inference for Edge AI: Evaluating Quantized LLMs for Energy Efficiency, Output Accuracy, and Inference Latency",
+    "authors": "Husom et al.",
+    "year": 2025,
+    "venue": "ACM Transactions on Internet of Things",
+    "url": "https://doi.org/10.1145/3767742",
+    "topic": "sustainability"
+  },
+  {
+    "id": "chung2025mlenergy",
+    "title": "The ML.ENERGY Benchmark: Toward Automated Inference Energy Measurement and Optimization",
+    "authors": "Chung et al.",
+    "year": 2025,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/085713-3652",
+    "topic": "sustainability"
+  },
+  {
+    "id": "wu2024beyond",
+    "title": "Beyond Efficiency: Scaling AI Sustainably",
+    "authors": "Wu et al.",
+    "year": 2024,
+    "venue": "IEEE Micro",
+    "url": "https://doi.org/10.1109/MM.2024.3409275",
+    "topic": "sustainability"
+  },
+  {
+    "id": "kumar2024cegi",
+    "title": "CEGI: Measuring the trade-off between efficiency and carbon emissions for SLMs and VLMs",
+    "authors": "Kumar et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2412.02602",
+    "topic": "sustainability"
+  },
+  {
+    "id": "liu2024green",
+    "title": "Green AI: Exploring Carbon Footprints, Mitigation Strategies, and Trade Offs in Large Language Model Training",
+    "authors": "Liu and Yin",
+    "year": 2024,
+    "venue": "Discover Artificial Intelligence",
+    "url": "https://doi.org/10.1007/s44163-024-00149-w",
+    "topic": "sustainability"
+  },
+  {
+    "id": "luccioni2024power",
+    "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+    "authors": "Luccioni et al.",
+    "year": 2024,
+    "venue": "FAccT",
+    "url": "https://doi.org/10.1145/3630106.3658542",
+    "topic": "sustainability"
+  },
+  {
+    "id": "husom2024price",
+    "title": "The Price of Prompting: Profiling Energy Use in Large Language Models Inference",
+    "authors": "Husom et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2407.16893",
+    "topic": "sustainability"
+  },
+  {
+    "id": "li2023clover",
+    "title": "Clover: Toward Sustainable AI with Carbon-Aware Machine Learning Inference Service",
+    "authors": "Li et al.",
+    "year": 2023,
+    "venue": "SC",
+    "url": "https://doi.org/10.1145/3581784.3607034",
+    "topic": "sustainability"
+  },
+  {
+    "id": "luccioni2023bloom",
+    "title": "Estimating the Carbon Footprint of BLOOM, a 176B Parameter Language Model",
+    "authors": "Luccioni et al.",
+    "year": 2023,
+    "venue": "Journal of Machine Learning Research",
+    "url": "https://arxiv.org/abs/2211.02001",
+    "topic": "sustainability"
+  },
+  {
+    "id": "patterson2021carbon",
+    "title": "Carbon Emissions and Large Neural Network Training",
+    "authors": "Patterson et al.",
+    "year": 2021,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2104.10350",
+    "topic": "sustainability"
+  },
+  {
+    "id": "bi2025judgeboard",
+    "title": "JudgeBoard: Benchmarking and Enhancing Small Language Models for Reasoning Evaluation",
+    "authors": "Bi et al.",
+    "year": 2026,
+    "venue": "AAAI",
+    "url": "https://doi.org/10.1609/aaai.v40i36.40256",
+    "topic": "evaluation"
+  },
+  {
+    "id": "yang2025controllable",
+    "title": "A Controllable Examination for Long-Context Language Models",
+    "authors": "Yang et al.",
+    "year": 2025,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/085713-2939",
+    "topic": "evaluation"
+  },
+  {
+    "id": "wang2025benchmark",
+    "title": "Benchmark Self-Evolving: A Multi-Agent Framework for Dynamic LLM Evaluation",
+    "authors": "Wang et al.",
+    "year": 2025,
+    "venue": "COLING",
+    "url": "https://arxiv.org/abs/2402.11443",
+    "topic": "evaluation"
+  },
+  {
+    "id": "liu2025canonebllm",
+    "title": "Can 1B LLM Surpass 405B LLM? Rethinking Compute-Optimal Test-Time Scaling",
+    "authors": "Liu et al.",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2502.06703",
+    "topic": "evaluation"
+  },
+  {
+    "id": "mirzadeh2025gsmsymbolic",
+    "title": "GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models",
+    "authors": "Mirzadeh et al.",
+    "year": 2025,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2410.05229",
+    "topic": "evaluation"
+  },
+  {
+    "id": "yen2025helmet",
+    "title": "HELMET: How to Evaluate Long-Context Models Effectively and Thoroughly",
+    "authors": "Yen et al.",
+    "year": 2025,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2410.02694",
+    "topic": "evaluation"
+  },
+  {
+    "id": "pham2025slm",
+    "title": "SLM-Bench: A Comprehensive Benchmark of Small Language Models on Environmental Impacts",
+    "authors": "Pham et al.",
+    "year": 2025,
+    "venue": "Findings of EMNLP",
+    "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.1165",
+    "topic": "evaluation"
+  },
+  {
+    "id": "roig2025kami",
+    "title": "Towards a Standard, Enterprise-Relevant Agentic AI Benchmark: Lessons from 5.5 Billion Tokens' Worth of Agentic AI Evaluations",
+    "authors": "Roig",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2511.08042",
+    "topic": "evaluation"
+  },
+  {
+    "id": "liu2024agentbench",
+    "title": "AgentBench: Evaluating LLMs as Agents",
+    "authors": "Liu et al.",
+    "year": 2024,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2308.03688",
+    "topic": "evaluation"
+  },
+  {
+    "id": "li2024gsmplus",
+    "title": "GSM-Plus: A Comprehensive Benchmark for Evaluating the Robustness of LLMs as Mathematical Problem Solvers",
+    "authors": "Li et al.",
+    "year": 2024,
+    "venue": "ACL",
+    "url": "https://doi.org/10.18653/v1/2024.acl-long.163",
+    "topic": "evaluation"
+  },
+  {
+    "id": "murthy2024mobileaibench",
+    "title": "MobileAIBench: Benchmarking LLMs and LMMs for On-Device Use Cases",
+    "authors": "Murthy et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2406.10290",
+    "topic": "evaluation"
+  },
+  {
+    "id": "hsieh2024ruler",
+    "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+    "authors": "Hsieh et al.",
+    "year": 2024,
+    "venue": "COLM",
+    "url": "https://doi.org/10.52202/087200-0102",
+    "topic": "evaluation"
+  },
+  {
+    "id": "zheng2023judging",
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "authors": "Zheng et al.",
+    "year": 2023,
+    "venue": "NeurIPS",
+    "url": "https://doi.org/10.52202/075280-2020",
+    "topic": "evaluation"
+  }
+]

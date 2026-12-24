@@ -1,0 +1,21 @@
+[
+  { "id": "surveys", "title": "Surveys and position papers" },
+  { "id": "foundations", "title": "Scaling and foundations" },
+  { "id": "model-reports", "title": "Model reports" },
+  { "id": "architecture", "title": "Architecture and attention" },
+  { "id": "data-distillation", "title": "Training data and distillation" },
+  { "id": "finetuning", "title": "Fine-tuning and adaptation" },
+  { "id": "compression", "title": "Quantization, pruning and cache compression" },
+  { "id": "edge", "title": "On-device and edge inference" },
+  { "id": "multimodal", "title": "Multimodal and embodied models on device" },
+  { "id": "routing", "title": "Routing, cascading and task splitting" },
+  { "id": "speculative", "title": "Speculative and collaborative decoding" },
+  { "id": "privacy-training", "title": "Private inference and collaborative training" },
+  { "id": "multilingual", "title": "Multilingual models and tokenization" },
+  { "id": "trust", "title": "Safety, privacy, bias and hallucination" },
+  { "id": "healthcare", "title": "Healthcare" },
+  { "id": "law-finance", "title": "Law and finance" },
+  { "id": "education-science", "title": "Education, science and engineering" },
+  { "id": "sustainability", "title": "Energy and sustainability" },
+  { "id": "evaluation", "title": "Benchmarks and evaluation" }
+]
