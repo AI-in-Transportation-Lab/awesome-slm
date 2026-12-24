@@ -1,0 +1,14 @@
+{
+  "name": "awesome-slm",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Papers, models and tools for small language models, with a daily list of new arXiv papers.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "update": "node scripts/update-candidates.js",
+    "validate": "node scripts/validate.js",
+    "build:readme": "node scripts/build-readme.js",
+    "build": "npm run validate && npm run build:readme"
+  }
+}
