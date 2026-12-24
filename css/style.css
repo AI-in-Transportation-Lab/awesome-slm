@@ -23,6 +23,8 @@ button,input{font:inherit;color:inherit}
 .bar nav a{padding:.55rem 0;border-bottom:3px solid transparent;white-space:nowrap}
 .bar nav a:hover{border-color:var(--line)}
 .bar nav a[aria-current]{border-color:var(--device)}
+.bar .bar-repo{flex:none;padding:.4rem .8rem;background:var(--ink);color:var(--paper);font-size:.95rem;font-weight:650}
+.bar .bar-repo:hover{background:var(--device)}
 
 /* story */
 #story{position:relative}

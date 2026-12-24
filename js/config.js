@@ -1,7 +1,7 @@
 /* Links and citation for the last section. A link with an empty url stays hidden. */
 window.SITE = {
   links: [
-    { label: 'Browse the paper, model and tool list', url: 'https://github.com/AI-in-Transportation-Lab/awesome-slm' },
+    { label: 'Paper, model and tool list on GitHub', url: 'https://github.com/AI-in-Transportation-Lab/awesome-slm' },
     { label: 'Read the article (PDF)', url: '' },
     { label: 'Read the supplement (PDF)', url: '' },
     { label: 'Publisher page', url: '' }
