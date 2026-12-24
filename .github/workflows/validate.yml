@@ -1,0 +1,26 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm run build
+      - name: Generated Markdown is up to date
+        run: |
+          git diff --exit-code README.md NEW.md || {
+            echo "::error::Run 'npm run build' and commit README.md and NEW.md."
+            exit 1
+          }
