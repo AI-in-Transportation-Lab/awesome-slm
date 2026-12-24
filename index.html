@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How small is small? A companion to "Small Language Models: A Unified Survey"</title>
+<meta name="description" content="Squeeze a language model into a phone, race it against the cloud, and see where small models match large ones. An interactive companion to Small Language Models: A Unified Survey.">
+<meta name="theme-color" content="#edf1f7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23f26b21' d='M0 0h8v8H0z'/%3E%3Cpath fill='%232448e0' d='M0 5h3v3H0z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#fit">Skip the opening story</a>
+<header class="bar">
+  <a class="bar-title" href="#top">How small is small?</a>
+  <nav aria-label="Chapters">
+    <a href="#story">Fit</a><a href="#frontier">Skill</a><a href="#together">Teamwork</a><a href="#race">Race</a><a href="#languages">Language</a><a href="#trust">Trust</a><a href="#energy">Energy</a><a href="#models">Models</a><a href="#open">Open problems</a><a href="#paper">Paper</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section id="story" aria-label="How a language model fits on a phone">
+  <div class="stage"><canvas id="cells" role="img" aria-label="A field of small squares. Each one stands for ten million parameters of a language model. They rearrange as the story moves on."></canvas></div>
+
+  <div class="step hero" data-scene="field">
+    <div class="copy">
+      <h1 id="title" aria-label="How small is small?">How small is small?</h1>
+      <p class="lede">This screen holds GPT-3. Each square is ten million of its parameters, and there are 17,500 of them. In 2020 that was what a language model looked like.</p>
+      <p>Scroll, and we will get one into a phone.</p>
+    </div>
+  </div>
+
+  <div class="step" data-scene="cutoffs">
+    <div class="copy">
+      <h2>First, nobody agrees on the word</h2>
+      <p>Here are four newer models at the same scale. Which of them are small? Published papers draw the line in different places. Pick one.</p>
+      <div class="pick" role="radiogroup" aria-label="Size cutoff from the literature" id="cutoffs">
+        <button role="radio" aria-checked="false" data-v="1">1B</button><button role="radio" aria-checked="false" data-v="5">5B</button><button role="radio" aria-checked="false" data-v="8">8B</button><button role="radio" aria-checked="true" data-v="10">10B</button>
+      </div>
+      <p id="cutoff-says" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div class="step" data-scene="overflow">
+    <div class="copy">
+      <h2>So ask the phone</h2>
+      <p>This is Qwen2.5-7B, 762 squares, at the usual 16 bits per parameter. The weights take 15.2 GB. A device with 12 GB of memory has about 8.5 GB of it free to use.</p>
+      <p>It does not fit. The size of the model has not told us that. The phone has.</p>
+    </div>
+  </div>
+
+  <div class="step" data-scene="packed">
+    <div class="copy">
+      <h2>Keep every parameter, store it in fewer bits</h2>
+      <p>Round each weight to about 4.5 bits and the same 762 squares shrink to 4.3 GB. Add 0.2 GB for the cache that remembers the conversation, and the phone has room left.</p>
+      <p>Rounding has a price, and smaller models pay more of it. A basic method cost Llama 3.2 3B 2.9 points on the MMLU knowledge test and cost the 1B model 6.0. Training with the rounding in mind brought the 1B loss down to 0.3.</p>
+    </div>
+  </div>
+
+  <div class="step" data-scene="read">
+    <div class="copy">
+      <h2>Fitting is only half of it</h2>
+      <p>To write one token, roughly a short word, the phone reads almost the whole model out of memory. Then it does it again for the next one.</p>
+      <p>Memory bandwidth therefore sets a ceiling: at most 20 tokens per second for this model on this phone. The picture is slowed 40 times.</p>
+    </div>
+  </div>
+
+  <div class="step" data-scene="sparse">
+    <div class="copy">
+      <h2>Unless it only reads what it needs</h2>
+      <p>LFM2-8B-A1B stores more, 834 squares. But it is a mixture of experts, and each token wakes only 156 of them.</p>
+      <p>It takes slightly more memory than the last model and its ceiling is four and a half times higher, at 91 tokens per second. One parameter count cannot describe it. You need two.</p>
+    </div>
+  </div>
+</section>
+
+<section id="fit" class="ground-device">
+  <div class="wrap">
+    <h2>Small means it fits your device</h2>
+    <p class="intro">The survey turns the word into a test. A model is small for a device when its weights and cache fit in memory and it can decode fast enough at the precision and length you will really use. There is a third test, energy per token, which has to be measured. Try the first two.</p>
+    <div class="fit-grid">
+      <form class="fit-controls" id="fit-form" aria-label="Choose a model and a device">
+        <fieldset><legend>Model</legend><div class="pick wrapish" id="fit-model"></div></fieldset>
+        <fieldset><legend>Device</legend><div class="pick wrapish" id="fit-device"></div></fieldset>
+        <fieldset><legend>Precision</legend><div class="pick" id="fit-bits"></div></fieldset>
+        <div class="slide"><label for="fit-ctx">Conversation length</label><output id="fit-ctx-out" for="fit-ctx"></output><input id="fit-ctx" type="range" min="10" max="15" step="1" value="12"></div>
+        <fieldset><legend>Fast enough for</legend><div class="pick" id="fit-rate"></div></fieldset>
+      </form>
+      <div class="fit-result">
+        <p class="verdict" id="fit-verdict" aria-live="polite"></p>
+        <div class="tank" id="fit-tank"><div class="tank-w"></div><div class="tank-k"></div><div class="tank-line"></div></div>
+        <dl class="tank-key" id="fit-key"></dl>
+        <div class="typed"><p class="typed-cap" id="fit-typed-cap"></p><p id="fit-typed" aria-hidden="true"></p></div>
+      </div>
+    </div>
+    <p class="source">The ceiling is memory bandwidth divided by the bytes read per token. In 27 published measurements, real speeds reached 0.37 to 0.88 of it. Article, Section 3.2 and Table 3.</p>
+  </div>
+</section>
+
+<section id="frontier">
+  <div class="wrap">
+    <h2>What a small model can and cannot do</h2>
+    <p class="intro">One family, Qwen2.5, comes in seven sizes that run from half a billion parameters to 72 billion. For each task, the solid square marks the smallest size that gets close enough to the largest. You decide what close enough means.</p>
+    <div class="slide wide"><label for="share">Close enough is</label><output id="share-out" for="share"></output><input id="share" type="range" min="60" max="100" step="1" value="90"></div>
+    <p class="says" id="frontier-says" aria-live="polite"></p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Scores by task and model size"><table class="heat" id="heat"></table></div>
+    <p class="source">Scores in percent. In the two function-calling rows, models up to 7B were tuned for the job and the 72B model was only prompted. Article, Section 10.2, and Supplementary Table S20.</p>
+    <div class="aside">
+      <p>The pattern holds beyond this family. Across 31 tasks, tuned models of 2.5 to 8.5B parameters beat an untuned GPT-4 in 72% of comparisons. Then someone added two clauses to grade-school maths problems. Gemma 2 9B lost 37 points. GPT-4o lost 7.</p>
+    </div>
+  </div>
+</section>
+
+<section id="together">
+  <div class="wrap">
+    <h2>Six ways to work with a bigger model</h2>
+    <p class="intro">A small model on the phone and a large one in the cloud can share a job. The survey sorts every method by two questions. What do they exchange, and when?</p>
+    <div class="pick wrapish" id="par-pick" role="radiogroup" aria-label="Collaboration pattern"></div>
+    <div class="par">
+      <div class="par-stage">
+        <svg id="par-svg" viewBox="30 0 820 300" role="img" aria-labelledby="par-svg-t"><title id="par-svg-t">Messages between you, the phone, and the cloud</title></svg>
+        <button class="plain" id="par-play" type="button">Pause</button>
+      </div>
+      <ol id="par-steps"></ol>
+      <dl id="par-facts"></dl>
+    </div>
+    <p class="source">Article, Section 7 and Table 6. T with subscript S, L, R and V is the time of the small model, large model, router and verifier. The share of queries sent to the large model is p.</p>
+
+    <div class="spec">
+      <div>
+        <h3>The fourth one, up close</h3>
+        <p>In speculative decoding the phone guesses several tokens and the cloud checks them all in one pass. It keeps the run up to the first bad guess and supplies one token itself, so in the standard version the text comes out just as the large model alone would have written it.</p>
+        <div class="slide"><label for="sp-a">Chance the cloud accepts a guess</label><output id="sp-a-out" for="sp-a"></output><input id="sp-a" type="range" min="30" max="95" step="1" value="68"></div>
+        <div class="slide"><label for="sp-k">Guesses per round</label><output id="sp-k-out" for="sp-k"></output><input id="sp-k" type="range" min="1" max="8" step="1" value="4"></div>
+      </div>
+      <div>
+        <div class="tiles" id="sp-tiles"></div>
+        <button class="solid" id="sp-run" type="button">Run a round</button>
+        <p id="sp-says" aria-live="polite"></p>
+        <p id="sp-exp"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="race" class="ground-cloud">
+  <div class="wrap">
+    <h2>Now race them</h2>
+    <p class="intro">One chat request, 1,020 tokens in and 129 out. A 1B model runs on the phone and a 70B model runs in the cloud. Every lane plays in real time.</p>
+    <div class="race-controls">
+      <fieldset><legend>Network</legend><div class="pick" id="race-net"></div></fieldset>
+      <fieldset><legend>Cloud speed</legend><div class="pick" id="race-cloud"></div></fieldset>
+      <button class="solid" id="race-go" type="button">Start the race</button>
+    </div>
+    <p class="says" id="race-says" aria-live="polite"></p>
+    <div class="lanes" id="lanes"></div>
+    <p class="source">Modeled, not measured on one system: the inputs are published phone, GPU and network measurements plus labeled assumptions. The device writes 4-bit Llama 3.2 1B, and answer quality is not part of the race. Article, Section 6.4 and Table 5. The page runs the same equations as the supplement's script.</p>
+  </div>
+</section>
+
+<section id="languages">
+  <div class="wrap">
+    <h2>The same sentence costs more in Burmese</h2>
+    <p class="intro">Models read and write tokens, and a tokenizer trained mostly on English chops other scripts into fragments. The bars show the average length of the same 1,012 sentences in 16 languages. Each extra token is another pass through the model.</p>
+    <div class="pick wrapish" id="lang-pick" role="radiogroup" aria-label="Tokenizer"></div>
+    <p class="says" id="lang-says" aria-live="polite"></p>
+    <div class="langs" id="langs"></div>
+    <p class="source">Mean tokens per sentence, FLORES-200 devtest, counted for the survey with each model's released tokenizer. Supplementary Table S25.</p>
+    <div class="aside"><p>Drafting several tokens at once ought to help, but it helps English most. One 8B system ran 2.38 times faster in English, 1.10 times in German, and slowed to 0.71 in Japanese.</p></div>
+  </div>
+</section>
+
+<section id="trust">
+  <div class="wrap">
+    <h2>What shrinking does to trust</h2>
+    <div class="trust-grid">
+      <article>
+        <h3>Forgotten facts can come back</h3>
+        <p>Researchers made 7B models unlearn selected knowledge. Then they compressed them.</p>
+        <div class="forget" id="forget" aria-hidden="true"></div>
+        <div class="pick" id="forget-pick" role="radiogroup" aria-label="Precision after unlearning"><button role="radio" aria-checked="true" data-v="21">Full precision</button><button role="radio" aria-checked="false" data-v="83">Rounded to 4 bits</button></div>
+        <p id="forget-says" aria-live="polite"></p>
+      </article>
+      <article>
+        <h3>Size does not predict a jailbreak</h3>
+        <p>Of 59 small models tested, 36 gave in to more than 40% of jailbreak attempts on average. How many parameters they had, from 135M to 5B, had no significant correlation with the result.</p>
+        <div class="jail" id="jail" role="img" aria-label="59 squares, 36 of them filled"></div>
+      </article>
+      <article>
+        <h3>And bias goes both ways</h3>
+        <p>Stereotype scores fell under 8-bit compression in one study. In another, three small models agreed with more stereotypes in their compressed phone versions than on a server. Small is not uniformly worse. It has to be tested after compression, in every language it will serve.</p>
+      </article>
+    </div>
+    <p class="source">Article, Section 5.</p>
+  </div>
+</section>
+
+<section id="energy">
+  <div class="wrap">
+    <h2>Smaller is greener, usually</h2>
+    <p class="intro">Three questions. Guess before you look.</p>
+    <div class="quiz" id="quiz"></div>
+    <p class="source">Article, Section 9.</p>
+  </div>
+</section>
+
+<section id="models">
+  <div class="wrap">
+    <h2>48 models, seven years</h2>
+    <p class="intro">Every model in the survey's catalog, by release month and size. Where two marks are joined, the hollow one is what the model stores and the solid one is what it uses per token. The years before 2023 are squeezed together.</p>
+    <div class="pick wrapish" id="cat-pick" role="radiogroup" aria-label="Highlight models"></div>
+    <div class="cat">
+      <div class="table-scroll cat-scroll"><svg id="cat-svg" role="group" aria-label="Models by release date and parameter count"></svg></div>
+      <div class="cat-card" id="cat-card" aria-live="polite"></div>
+    </div>
+    <p class="source">Release months, counts and sources are in Supplementary Table S2.</p>
+  </div>
+</section>
+
+<section id="open" class="ground-ink">
+  <div class="wrap">
+    <h2>Twelve things nobody has settled</h2>
+    <p class="intro">The tiers build on one another. Without shared measurements, a gain reported on one device cannot be compared with a gain on the next.</p>
+    <div id="problems"></div>
+    <p class="source">Open one to see the evidence behind it. Article, Section 11 and Table 9.</p>
+  </div>
+</section>
+
+<section id="paper">
+  <div class="wrap paper">
+    <div>
+      <h2>The paper</h2>
+      <p class="paper-title">Small Language Models: A Unified Survey</p>
+      <p>Gaurab Chhetri, Shriyank Somvanshi, Md Monzurul Islam, Biplov Pandey, Irfan Sarwar Pranjol, and Subasish Das. Texas State University.</p>
+      <p>The article and its supplement cite <span id="works"></span> works. Here you have seen a few dozen of their numbers. The paper has the conditions behind each one, and the conditions matter.</p>
+      <p id="paper-links" hidden></p>
+    </div>
+    <figure>
+      <figcaption>Cite it</figcaption>
+      <pre id="bib"></pre>
+      <button class="solid" id="copy" type="button">Copy citation</button>
+    </figure>
+  </div>
+</section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/model.js"></script>
+<script src="js/story.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
