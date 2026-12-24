@@ -1,0 +1,14 @@
+name: Suggest a paper, model or tool
+description: Tell us what is missing from the list
+body:
+  - type: dropdown
+    id: kind
+    attributes: {label: "What is it?", options: [Paper, Model, Tool]}
+    validations: {required: true}
+  - type: input
+    id: link
+    attributes: {label: Link, description: "DOI, arXiv page, model card or repository"}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: "Why does it belong here?"}

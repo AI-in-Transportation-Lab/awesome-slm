@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contributing guide
+    url: https://github.com/AI-in-Transportation-Lab/awesome-slm/blob/main/CONTRIBUTING.md
+    about: What belongs in the list and how the data files work.

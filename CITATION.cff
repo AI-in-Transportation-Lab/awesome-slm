@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite the survey. The reference will be updated once the paper is published."
+title: "Awesome SLM"
+type: dataset
+repository-code: "https://github.com/AI-in-Transportation-Lab/awesome-slm"
+url: "https://ai-in-transportation-lab.github.io/awesome-slm/"
+license: MIT
+authors: &authors
+  - {family-names: Chhetri, given-names: Gaurab, affiliation: "Texas State University"}
+  - {family-names: Somvanshi, given-names: Shriyank, affiliation: "Texas State University"}
+  - {family-names: Islam, given-names: Md Monzurul, affiliation: "Texas State University"}
+  - {family-names: Pandey, given-names: Biplov, affiliation: "Texas State University"}
+  - {family-names: Pranjol, given-names: Irfan Sarwar, affiliation: "Texas State University"}
+  - {family-names: Das, given-names: Subasish, affiliation: "Texas State University"}
+preferred-citation:
+  type: unpublished
+  title: "Small Language Models: A Unified Survey"
+  year: 2026
+  authors: *authors
