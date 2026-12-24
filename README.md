@@ -512,7 +512,23 @@ Twelve questions the survey leaves open, in three tiers. The [website](https://a
 
 A daily job finds these by keyword. They have not been read or checked.
 
-Nothing yet.
+- 2026-12-22 [SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving](https://arxiv.org/abs/2612.36498). Hyejung Hwang et al.
+- 2026-12-22 [Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017). Ahmed Elmokashfi and Usama Ahmed.
+- 2026-12-21 [A Small-Language-Model Controller for Multi-Constraint Power Allocation in Cell-Free mMIMO](https://arxiv.org/abs/2612.34924). Irched Chafaa et al.
+- 2026-12-21 [Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs](https://arxiv.org/abs/2612.34915). Martino M. L. Pulici et al.
+- 2026-12-21 [Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding](https://arxiv.org/abs/2612.34111). Zengzipeng Tang et al.
+- 2026-12-20 [Interpretable classifiers teach a small language model to predict context-dependent perturbation response](https://arxiv.org/abs/2612.33432). Barbara Bodinier et al.
+- 2026-12-19 [Can Small Language Models Detect Hate Speech? When Humans and Models Disagree](https://arxiv.org/abs/2612.32045). Aritz Gorostiza et al.
+- 2026-12-17 [AI-Powered Text-to-SQL System for Large Databases](https://arxiv.org/abs/2612.28376). Mukesh Kumar Singh.
+- 2026-12-17 [Evaluating the Potential of Small Language Models to Support Mathematics Education](https://arxiv.org/abs/2612.28878). Eleni A. Dimitriadou and Michail N. Giannakos.
+- 2026-12-17 [How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use](https://arxiv.org/abs/2612.28037). Sirisilp Kongsilp.
+- 2026-12-16 [Mobilizing Patient Outcome Analysis by Small Language Models](https://arxiv.org/abs/2612.27546). Ibra Niang et al.
+- 2026-12-16 [Smaller, Cheaper, Faster: Small Language Models Are Competent Chest CT Report Generators](https://arxiv.org/abs/2612.25678). Mahima Chaudhary et al.
+- 2026-12-16 [Streaming Contextual Biasing for On-Device Speech LLMs](https://arxiv.org/abs/2612.27663). Mohammad Sadegh Rasooli et al.
+- 2026-12-15 [CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models](https://arxiv.org/abs/2612.24005). Dongsheng Xu et al.
+- 2026-12-15 [Harness engineering as a capacity substitute for small language models on commodity hardware](https://arxiv.org/abs/2612.27703). Abdüssamet Sökel.
+
+All 58 are in [NEW.md](NEW.md).
 
 ## Cite
 

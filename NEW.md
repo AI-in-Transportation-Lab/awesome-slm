@@ -3,4 +3,61 @@
 
 Found by keyword and updated daily. Nobody has read or checked these papers. The curated list is in [README.md](README.md).
 
-
+- 2026-12-22 [SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving](https://arxiv.org/abs/2612.36498). Hyejung Hwang et al.
+- 2026-12-22 [Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017). Ahmed Elmokashfi and Usama Ahmed.
+- 2026-12-21 [A Small-Language-Model Controller for Multi-Constraint Power Allocation in Cell-Free mMIMO](https://arxiv.org/abs/2612.34924). Irched Chafaa et al.
+- 2026-12-21 [Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs](https://arxiv.org/abs/2612.34915). Martino M. L. Pulici et al.
+- 2026-12-21 [Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding](https://arxiv.org/abs/2612.34111). Zengzipeng Tang et al.
+- 2026-12-20 [Interpretable classifiers teach a small language model to predict context-dependent perturbation response](https://arxiv.org/abs/2612.33432). Barbara Bodinier et al.
+- 2026-12-19 [Can Small Language Models Detect Hate Speech? When Humans and Models Disagree](https://arxiv.org/abs/2612.32045). Aritz Gorostiza et al.
+- 2026-12-17 [AI-Powered Text-to-SQL System for Large Databases](https://arxiv.org/abs/2612.28376). Mukesh Kumar Singh.
+- 2026-12-17 [Evaluating the Potential of Small Language Models to Support Mathematics Education](https://arxiv.org/abs/2612.28878). Eleni A. Dimitriadou and Michail N. Giannakos.
+- 2026-12-17 [How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use](https://arxiv.org/abs/2612.28037). Sirisilp Kongsilp.
+- 2026-12-16 [Mobilizing Patient Outcome Analysis by Small Language Models](https://arxiv.org/abs/2612.27546). Ibra Niang et al.
+- 2026-12-16 [Smaller, Cheaper, Faster: Small Language Models Are Competent Chest CT Report Generators](https://arxiv.org/abs/2612.25678). Mahima Chaudhary et al.
+- 2026-12-16 [Streaming Contextual Biasing for On-Device Speech LLMs](https://arxiv.org/abs/2612.27663). Mohammad Sadegh Rasooli et al.
+- 2026-12-15 [CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models](https://arxiv.org/abs/2612.24005). Dongsheng Xu et al.
+- 2026-12-15 [Harness engineering as a capacity substitute for small language models on commodity hardware](https://arxiv.org/abs/2612.27703). Abdüssamet Sökel.
+- 2026-12-15 [Reverse-Verify-then-Forward: Building Optimal Synthetic Data for Training Small Language Models on Incremental Clinical Note Generation](https://arxiv.org/abs/2612.24101). Tathagata Raha et al.
+- 2026-12-15 [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](https://arxiv.org/abs/2612.25092). Anastasiia Barkina et al.
+- 2026-12-14 [Fewer Flags, More Silent Failures: Verifier-Guided Repair Shifts Risk onto the Human Reviewer of SLM-Written Clinical Workflows](https://arxiv.org/abs/2612.23323). Mouhammed Soliman et al.
+- 2026-12-13 [Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions](https://arxiv.org/abs/2612.20965). Kovan Mzwri et al.
+- 2026-12-13 [Does Better Rationale Generation Improve Classification? Context-Aware Fusion and Dual-Head Reasoning Distillation for Small Language Models](https://arxiv.org/abs/2612.21229). Guibin Chen.
+- 2026-12-13 [EROW: Scrubbing-Resilient On-Device Watermarking for Classification and Language Models](https://arxiv.org/abs/2612.20735). Yaxin Xiao et al.
+- 2026-12-13 [State Tracking and Decision Reliability in Small Language Models: Evidence from Multi-Turn Graph Tasks](https://arxiv.org/abs/2612.21021). Apurbo Banik Turjo et al.
+- 2026-12-12 [A Constraint-Aware Decision Framework for Resource-Efficient SLM Fine-Tuning](https://arxiv.org/abs/2612.19580). Arpita Kundu et al.
+- 2026-12-12 [From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs](https://arxiv.org/abs/2612.20252). Ayush Agarwal et al.
+- 2026-12-11 [CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation](https://arxiv.org/abs/2612.17860). Kyungkeon Chung et al.
+- 2026-12-10 [Early Hallucination Detection in Small Language Models via Confidence Trajectories](https://arxiv.org/abs/2612.16213). Mina Mikhael and Vadim Borisov.
+- 2026-12-10 [From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models](https://arxiv.org/abs/2612.17062). Nihal Gazi.
+- 2026-12-10 [Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures](https://arxiv.org/abs/2612.17576). Alex Souza Carvalho and Alessandro S. Nascimento.
+- 2026-12-10 [On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations](https://arxiv.org/abs/2612.15995). Seyed Mohammad Sanjari et al.
+- 2026-12-10 [Small Language Models for Verified OpenQASM State Preparation](https://arxiv.org/abs/2612.16559). Juhani Merilehto.
+- 2026-12-10 [When Logits Lie: Attacking and Defending Federated LLM Distillation](https://arxiv.org/abs/2612.15974). Sahar Ghoflsaz Ghinani and Elaheh Sadredini.
+- 2026-12-09 [Layout Complexity Does Not Predict Extraction Loss: A Pre-Registered Test of a Routing Signal for Small and Large Language Models](https://arxiv.org/abs/2612.14284). Riddhiman Sherlekar.
+- 2026-12-08 [Adaptive SLM-Based Guardrails via Hybrid Loss LoRA Fine-tuning for Adversarial Robustness](https://arxiv.org/abs/2612.12682). Tran Sinh Phuong Pham.
+- 2026-12-08 [GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents](https://arxiv.org/abs/2612.12439). Pengfeng Song and Yanan Gao.
+- 2026-12-06 [Fine-Tuned or Just Prompted? Pitfalls in Evaluating Reasoning Compression for Small Language Models](https://arxiv.org/abs/2612.09347). Jiayi Chen and Guiling Wang.
+- 2026-12-05 [Constrained Trajectory Optimization for Inference-Time Logic Recovery in Small Language Models](https://arxiv.org/abs/2612.08888). Akash Das and Ishan Roy.
+- 2026-12-05 [EdgeVisor: Breaking the Optimization Deadlock in Collaborative LLM Inference across Mobile Devices](https://arxiv.org/abs/2612.08632). Yanhui Bian et al.
+- 2026-12-04 [Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration](https://arxiv.org/abs/2612.07094). Hongyi Yang et al.
+- 2026-12-04 [Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails](https://arxiv.org/abs/2612.11826). Tim Frey and Christian Schmitt.
+- 2026-12-04 [SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework](https://arxiv.org/abs/2612.08353). Jawad Hossain et al.
+- 2026-12-04 [Watching the Forward Pass: Planted Sparse Payloads under Weight Audits, Excision and a Runtime Activation Monitor in Small Language Models](https://arxiv.org/abs/2612.07314). John J. O'Hare.
+- 2026-12-03 [Guará 0.8B: A Small Language Model for Brazilian Contexts](https://arxiv.org/abs/2612.05680). Wandemberg Gibaut and Pedro Augusto Luiz.
+- 2026-12-03 [When Does Fine-Tuning Overtake Prompting? An Accuracy and Cost Analysis of Small Language Models on Narrow Tasks](https://arxiv.org/abs/2612.05231). Urs Spiegelhalter et al.
+- 2026-12-02 [Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning](https://arxiv.org/abs/2612.04106). Fuyuan Zhang et al.
+- 2026-12-01 [Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency](https://arxiv.org/abs/2612.01130). Bhavya Yajush Awasthi and Amit Khaparde.
+- 2026-12-01 [Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents](https://arxiv.org/abs/2612.02758). Samreen Anjum et al.
+- 2026-12-01 [Help Is Not Always a Cost: Difficulty-Aware RL for Efficient Hybrid Intelligence](https://arxiv.org/abs/2612.01473). Hanning Zhang et al.
+- 2026-12-01 [Predicting End-to-End Fine-Tuning Time for Generative Language Models](https://arxiv.org/abs/2612.02766). Breno Beleza et al.
+- 2026-12-01 [The Slippery Slope: Dose-Controlled Measurement of Reward-Gaming Behavior in a Small Language Model](https://arxiv.org/abs/2612.00967). Wei Alexander Xin et al.
+- 2026-12-01 [Verified Numerics from Natural Language: Teaching a Small Language Model to Write Groundwater-Flow Solvers](https://arxiv.org/abs/2612.01303). Binyao Guo and Honghui Du.
+- 2026-11-30 [Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?](https://arxiv.org/abs/2611.41807). Dimitrios Andreakis et al.
+- 2026-11-30 [Evaluating Customer Simulators: How Well Do They Mimic Humans?](https://arxiv.org/abs/2611.41302). Morgan Veyret et al.
+- 2026-11-30 [Predicting Training Exposure and Response Reliability in a Small Language Model with a Two-Expert Architecture](https://arxiv.org/abs/2611.40760). Artem Suslov.
+- 2026-11-30 [RTLuminate: Illuminating RTL Code Generation with Assertion Feedback](https://arxiv.org/abs/2611.41490). Arash Ardakani et al.
+- 2026-11-29 [MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents](https://arxiv.org/abs/2611.39870). Changsheng Zhao et al.
+- 2026-11-24 [A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit](https://arxiv.org/abs/2611.33133). Hussamuddin Syed.
+- 2026-11-24 [Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance](https://arxiv.org/abs/2611.33098). Lingwei Gu and Jimmy Lin.
+- 2026-11-24 [Scalpel and Brush: Pruning and Targeted Weight Editing of a Small Language Model by a Single LLM Agent](https://arxiv.org/abs/2611.33426). Sergei Koltcov et al.

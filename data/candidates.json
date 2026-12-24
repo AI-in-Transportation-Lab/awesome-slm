@@ -1,0 +1,663 @@
+[
+  {
+    "id": "2612.36498",
+    "title": "SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving",
+    "authors": [
+      "Hyejung Hwang",
+      "Jaeyoung Sim",
+      "Yuhsing Li"
+    ],
+    "n_authors": 11,
+    "published": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.36498"
+  },
+  {
+    "id": "2612.38017",
+    "title": "Small Language Models as Autonomous Operational Agents",
+    "authors": [
+      "Ahmed Elmokashfi",
+      "Usama Ahmed"
+    ],
+    "n_authors": 2,
+    "published": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.38017"
+  },
+  {
+    "id": "2612.34924",
+    "title": "A Small-Language-Model Controller for Multi-Constraint Power Allocation in Cell-Free mMIMO",
+    "authors": [
+      "Irched Chafaa",
+      "Giacomo Bacci",
+      "Luca Sanguinetti"
+    ],
+    "n_authors": 3,
+    "published": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34924"
+  },
+  {
+    "id": "2612.34915",
+    "title": "Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs",
+    "authors": [
+      "Martino M. L. Pulici",
+      "Diego Rincon-Yanez",
+      "Wilma J. Schmidt"
+    ],
+    "n_authors": 6,
+    "published": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34915"
+  },
+  {
+    "id": "2612.34111",
+    "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+    "authors": [
+      "Zengzipeng Tang",
+      "Yuxuan Sun",
+      "Jialin Dong"
+    ],
+    "n_authors": 5,
+    "published": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34111"
+  },
+  {
+    "id": "2612.33432",
+    "title": "Interpretable classifiers teach a small language model to predict context-dependent perturbation response",
+    "authors": [
+      "Barbara Bodinier",
+      "Gaetan Dissez",
+      "Lucile Ter-Minassian"
+    ],
+    "n_authors": 7,
+    "published": "2026-12-20",
+    "url": "https://arxiv.org/abs/2612.33432"
+  },
+  {
+    "id": "2612.32045",
+    "title": "Can Small Language Models Detect Hate Speech? When Humans and Models Disagree",
+    "authors": [
+      "Aritz Gorostiza",
+      "Encarnacion Hidalgo-Tenorio",
+      "Juan Luis Castro"
+    ],
+    "n_authors": 3,
+    "published": "2026-12-19",
+    "url": "https://arxiv.org/abs/2612.32045"
+  },
+  {
+    "id": "2612.28376",
+    "title": "AI-Powered Text-to-SQL System for Large Databases",
+    "authors": [
+      "Mukesh Kumar Singh"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28376"
+  },
+  {
+    "id": "2612.28878",
+    "title": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
+    "authors": [
+      "Eleni A. Dimitriadou",
+      "Michail N. Giannakos"
+    ],
+    "n_authors": 2,
+    "published": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28878"
+  },
+  {
+    "id": "2612.28037",
+    "title": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
+    "authors": [
+      "Sirisilp Kongsilp"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28037"
+  },
+  {
+    "id": "2612.27546",
+    "title": "Mobilizing Patient Outcome Analysis by Small Language Models",
+    "authors": [
+      "Ibra Niang",
+      "Yu Wu",
+      "Franck Dernoncourt"
+    ],
+    "n_authors": 7,
+    "published": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.27546"
+  },
+  {
+    "id": "2612.25678",
+    "title": "Smaller, Cheaper, Faster: Small Language Models Are Competent Chest CT Report Generators",
+    "authors": [
+      "Mahima Chaudhary",
+      "Rushil Anirudh",
+      "Jayaraman J. Thiagarajan"
+    ],
+    "n_authors": 3,
+    "published": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.25678"
+  },
+  {
+    "id": "2612.27663",
+    "title": "Streaming Contextual Biasing for On-Device Speech LLMs",
+    "authors": [
+      "Mohammad Sadegh Rasooli",
+      "Chao-Wei Huang",
+      "Suwon Shon"
+    ],
+    "n_authors": 3,
+    "published": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.27663"
+  },
+  {
+    "id": "2612.24005",
+    "title": "CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models",
+    "authors": [
+      "Dongsheng Xu",
+      "Boheng Chen",
+      "Shuai Cao"
+    ],
+    "n_authors": 9,
+    "published": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.24005"
+  },
+  {
+    "id": "2612.27703",
+    "title": "Harness engineering as a capacity substitute for small language models on commodity hardware",
+    "authors": [
+      "Abdüssamet Sökel"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.27703"
+  },
+  {
+    "id": "2612.24101",
+    "title": "Reverse-Verify-then-Forward: Building Optimal Synthetic Data for Training Small Language Models on Incremental Clinical Note Generation",
+    "authors": [
+      "Tathagata Raha",
+      "Clement Christophe",
+      "Praveenkumar Kanithi"
+    ],
+    "n_authors": 4,
+    "published": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.24101"
+  },
+  {
+    "id": "2612.25092",
+    "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
+    "authors": [
+      "Anastasiia Barkina",
+      "Arsenii Varaksin",
+      "Dmitrii Koptev"
+    ],
+    "n_authors": 5,
+    "published": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.25092"
+  },
+  {
+    "id": "2612.23323",
+    "title": "Fewer Flags, More Silent Failures: Verifier-Guided Repair Shifts Risk onto the Human Reviewer of SLM-Written Clinical Workflows",
+    "authors": [
+      "Mouhammed Soliman",
+      "Moritz Langenberg",
+      "Benjamin Hamm"
+    ],
+    "n_authors": 6,
+    "published": "2026-12-14",
+    "url": "https://arxiv.org/abs/2612.23323"
+  },
+  {
+    "id": "2612.20965",
+    "title": "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions",
+    "authors": [
+      "Kovan Mzwri",
+      "Márta Turcsányi-Szabo",
+      "Zsuzsa Pluhár"
+    ],
+    "n_authors": 3,
+    "published": "2026-12-13",
+    "url": "https://arxiv.org/abs/2612.20965"
+  },
+  {
+    "id": "2612.21229",
+    "title": "Does Better Rationale Generation Improve Classification? Context-Aware Fusion and Dual-Head Reasoning Distillation for Small Language Models",
+    "authors": [
+      "Guibin Chen"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-13",
+    "url": "https://arxiv.org/abs/2612.21229"
+  },
+  {
+    "id": "2612.20735",
+    "title": "EROW: Scrubbing-Resilient On-Device Watermarking for Classification and Language Models",
+    "authors": [
+      "Yaxin Xiao",
+      "Haoyang Li",
+      "Yulin Jin"
+    ],
+    "n_authors": 7,
+    "published": "2026-12-13",
+    "url": "https://arxiv.org/abs/2612.20735"
+  },
+  {
+    "id": "2612.21021",
+    "title": "State Tracking and Decision Reliability in Small Language Models: Evidence from Multi-Turn Graph Tasks",
+    "authors": [
+      "Apurbo Banik Turjo",
+      "Sushmita Paul",
+      "Chowdhury Mohammad Rakin Haider"
+    ],
+    "n_authors": 3,
+    "published": "2026-12-13",
+    "url": "https://arxiv.org/abs/2612.21021"
+  },
+  {
+    "id": "2612.19580",
+    "title": "A Constraint-Aware Decision Framework for Resource-Efficient SLM Fine-Tuning",
+    "authors": [
+      "Arpita Kundu",
+      "Joyita Chakraborty",
+      "Ashutosh Kumar"
+    ],
+    "n_authors": 4,
+    "published": "2026-12-12",
+    "url": "https://arxiv.org/abs/2612.19580"
+  },
+  {
+    "id": "2612.20252",
+    "title": "From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs",
+    "authors": [
+      "Ayush Agarwal",
+      "Ashish Talreja",
+      "Manasi Patwardhan"
+    ],
+    "n_authors": 4,
+    "published": "2026-12-12",
+    "url": "https://arxiv.org/abs/2612.20252"
+  },
+  {
+    "id": "2612.17860",
+    "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+    "authors": [
+      "Kyungkeon Chung",
+      "Hyejin Lee",
+      "Junyoung Park"
+    ],
+    "n_authors": 3,
+    "published": "2026-12-11",
+    "url": "https://arxiv.org/abs/2612.17860"
+  },
+  {
+    "id": "2612.16213",
+    "title": "Early Hallucination Detection in Small Language Models via Confidence Trajectories",
+    "authors": [
+      "Mina Mikhael",
+      "Vadim Borisov"
+    ],
+    "n_authors": 2,
+    "published": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.16213"
+  },
+  {
+    "id": "2612.17062",
+    "title": "From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models",
+    "authors": [
+      "Nihal Gazi"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.17062"
+  },
+  {
+    "id": "2612.17576",
+    "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+    "authors": [
+      "Alex Souza Carvalho",
+      "Alessandro S. Nascimento"
+    ],
+    "n_authors": 2,
+    "published": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.17576"
+  },
+  {
+    "id": "2612.15995",
+    "title": "On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations",
+    "authors": [
+      "Seyed Mohammad Sanjari",
+      "Mir Mehedi A. Pritom",
+      "Maanak Gupta"
+    ],
+    "n_authors": 3,
+    "published": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.15995"
+  },
+  {
+    "id": "2612.16559",
+    "title": "Small Language Models for Verified OpenQASM State Preparation",
+    "authors": [
+      "Juhani Merilehto"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.16559"
+  },
+  {
+    "id": "2612.15974",
+    "title": "When Logits Lie: Attacking and Defending Federated LLM Distillation",
+    "authors": [
+      "Sahar Ghoflsaz Ghinani",
+      "Elaheh Sadredini"
+    ],
+    "n_authors": 2,
+    "published": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.15974"
+  },
+  {
+    "id": "2612.14284",
+    "title": "Layout Complexity Does Not Predict Extraction Loss: A Pre-Registered Test of a Routing Signal for Small and Large Language Models",
+    "authors": [
+      "Riddhiman Sherlekar"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-09",
+    "url": "https://arxiv.org/abs/2612.14284"
+  },
+  {
+    "id": "2612.12682",
+    "title": "Adaptive SLM-Based Guardrails via Hybrid Loss LoRA Fine-tuning for Adversarial Robustness",
+    "authors": [
+      "Tran Sinh Phuong Pham"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-08",
+    "url": "https://arxiv.org/abs/2612.12682"
+  },
+  {
+    "id": "2612.12439",
+    "title": "GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents",
+    "authors": [
+      "Pengfeng Song",
+      "Yanan Gao"
+    ],
+    "n_authors": 2,
+    "published": "2026-12-08",
+    "url": "https://arxiv.org/abs/2612.12439"
+  },
+  {
+    "id": "2612.09347",
+    "title": "Fine-Tuned or Just Prompted? Pitfalls in Evaluating Reasoning Compression for Small Language Models",
+    "authors": [
+      "Jiayi Chen",
+      "Guiling Wang"
+    ],
+    "n_authors": 2,
+    "published": "2026-12-06",
+    "url": "https://arxiv.org/abs/2612.09347"
+  },
+  {
+    "id": "2612.08888",
+    "title": "Constrained Trajectory Optimization for Inference-Time Logic Recovery in Small Language Models",
+    "authors": [
+      "Akash Das",
+      "Ishan Roy"
+    ],
+    "n_authors": 2,
+    "published": "2026-12-05",
+    "url": "https://arxiv.org/abs/2612.08888"
+  },
+  {
+    "id": "2612.08632",
+    "title": "EdgeVisor: Breaking the Optimization Deadlock in Collaborative LLM Inference across Mobile Devices",
+    "authors": [
+      "Yanhui Bian",
+      "Weihong Wu",
+      "Can Chen"
+    ],
+    "n_authors": 9,
+    "published": "2026-12-05",
+    "url": "https://arxiv.org/abs/2612.08632"
+  },
+  {
+    "id": "2612.07094",
+    "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+    "authors": [
+      "Hongyi Yang",
+      "Ke Ma",
+      "Yanshan Li"
+    ],
+    "n_authors": 7,
+    "published": "2026-12-04",
+    "url": "https://arxiv.org/abs/2612.07094"
+  },
+  {
+    "id": "2612.11826",
+    "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+    "authors": [
+      "Tim Frey",
+      "Christian Schmitt"
+    ],
+    "n_authors": 2,
+    "published": "2026-12-04",
+    "url": "https://arxiv.org/abs/2612.11826"
+  },
+  {
+    "id": "2612.08353",
+    "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
+    "authors": [
+      "Jawad Hossain",
+      "Pin Yu Chen",
+      "Chong Liu"
+    ],
+    "n_authors": 3,
+    "published": "2026-12-04",
+    "url": "https://arxiv.org/abs/2612.08353"
+  },
+  {
+    "id": "2612.07314",
+    "title": "Watching the Forward Pass: Planted Sparse Payloads under Weight Audits, Excision and a Runtime Activation Monitor in Small Language Models",
+    "authors": [
+      "John J. O'Hare"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-04",
+    "url": "https://arxiv.org/abs/2612.07314"
+  },
+  {
+    "id": "2612.05680",
+    "title": "Guará 0.8B: A Small Language Model for Brazilian Contexts",
+    "authors": [
+      "Wandemberg Gibaut",
+      "Pedro Augusto Luiz"
+    ],
+    "n_authors": 2,
+    "published": "2026-12-03",
+    "url": "https://arxiv.org/abs/2612.05680"
+  },
+  {
+    "id": "2612.05231",
+    "title": "When Does Fine-Tuning Overtake Prompting? An Accuracy and Cost Analysis of Small Language Models on Narrow Tasks",
+    "authors": [
+      "Urs Spiegelhalter",
+      "Jörg K. H. Franke",
+      "Frank Hutter"
+    ],
+    "n_authors": 3,
+    "published": "2026-12-03",
+    "url": "https://arxiv.org/abs/2612.05231"
+  },
+  {
+    "id": "2612.04106",
+    "title": "Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning",
+    "authors": [
+      "Fuyuan Zhang",
+      "Xiaodong Zhong",
+      "Huabi Liang"
+    ],
+    "n_authors": 9,
+    "published": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.04106"
+  },
+  {
+    "id": "2612.01130",
+    "title": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
+    "authors": [
+      "Bhavya Yajush Awasthi",
+      "Amit Khaparde"
+    ],
+    "n_authors": 2,
+    "published": "2026-12-01",
+    "url": "https://arxiv.org/abs/2612.01130"
+  },
+  {
+    "id": "2612.02758",
+    "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+    "authors": [
+      "Samreen Anjum",
+      "Muhammad Saad",
+      "Ibrahim AbuAlhaol"
+    ],
+    "n_authors": 4,
+    "published": "2026-12-01",
+    "url": "https://arxiv.org/abs/2612.02758"
+  },
+  {
+    "id": "2612.01473",
+    "title": "Help Is Not Always a Cost: Difficulty-Aware RL for Efficient Hybrid Intelligence",
+    "authors": [
+      "Hanning Zhang",
+      "Huizi Mao",
+      "Shizhe Diao"
+    ],
+    "n_authors": 8,
+    "published": "2026-12-01",
+    "url": "https://arxiv.org/abs/2612.01473"
+  },
+  {
+    "id": "2612.02766",
+    "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+    "authors": [
+      "Breno Beleza",
+      "Felipe Lima",
+      "Isis Carvalho"
+    ],
+    "n_authors": 5,
+    "published": "2026-12-01",
+    "url": "https://arxiv.org/abs/2612.02766"
+  },
+  {
+    "id": "2612.00967",
+    "title": "The Slippery Slope: Dose-Controlled Measurement of Reward-Gaming Behavior in a Small Language Model",
+    "authors": [
+      "Wei Alexander Xin",
+      "Vikas Chelur",
+      "Rithika Devarakonda"
+    ],
+    "n_authors": 3,
+    "published": "2026-12-01",
+    "url": "https://arxiv.org/abs/2612.00967"
+  },
+  {
+    "id": "2612.01303",
+    "title": "Verified Numerics from Natural Language: Teaching a Small Language Model to Write Groundwater-Flow Solvers",
+    "authors": [
+      "Binyao Guo",
+      "Honghui Du"
+    ],
+    "n_authors": 2,
+    "published": "2026-12-01",
+    "url": "https://arxiv.org/abs/2612.01303"
+  },
+  {
+    "id": "2611.41807",
+    "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+    "authors": [
+      "Dimitrios Andreakis",
+      "Robert E. Blackwell",
+      "Anthony G. Cohn"
+    ],
+    "n_authors": 4,
+    "published": "2026-11-30",
+    "url": "https://arxiv.org/abs/2611.41807"
+  },
+  {
+    "id": "2611.41302",
+    "title": "Evaluating Customer Simulators: How Well Do They Mimic Humans?",
+    "authors": [
+      "Morgan Veyret",
+      "Quentin Brabant",
+      "G. Charbel N. Kindji"
+    ],
+    "n_authors": 4,
+    "published": "2026-11-30",
+    "url": "https://arxiv.org/abs/2611.41302"
+  },
+  {
+    "id": "2611.40760",
+    "title": "Predicting Training Exposure and Response Reliability in a Small Language Model with a Two-Expert Architecture",
+    "authors": [
+      "Artem Suslov"
+    ],
+    "n_authors": 1,
+    "published": "2026-11-30",
+    "url": "https://arxiv.org/abs/2611.40760"
+  },
+  {
+    "id": "2611.41490",
+    "title": "RTLuminate: Illuminating RTL Code Generation with Assertion Feedback",
+    "authors": [
+      "Arash Ardakani",
+      "Yujing Wang",
+      "Ryan Eun"
+    ],
+    "n_authors": 4,
+    "published": "2026-11-30",
+    "url": "https://arxiv.org/abs/2611.41490"
+  },
+  {
+    "id": "2611.39870",
+    "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+    "authors": [
+      "Changsheng Zhao",
+      "Ernie Chang",
+      "Zechun Liu"
+    ],
+    "n_authors": 8,
+    "published": "2026-11-29",
+    "url": "https://arxiv.org/abs/2611.39870"
+  },
+  {
+    "id": "2611.33133",
+    "title": "A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit",
+    "authors": [
+      "Hussamuddin Syed"
+    ],
+    "n_authors": 1,
+    "published": "2026-11-24",
+    "url": "https://arxiv.org/abs/2611.33133"
+  },
+  {
+    "id": "2611.33098",
+    "title": "Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance",
+    "authors": [
+      "Lingwei Gu",
+      "Jimmy Lin"
+    ],
+    "n_authors": 2,
+    "published": "2026-11-24",
+    "url": "https://arxiv.org/abs/2611.33098"
+  },
+  {
+    "id": "2611.33426",
+    "title": "Scalpel and Brush: Pruning and Targeted Weight Editing of a Small Language Model by a Single LLM Agent",
+    "authors": [
+      "Sergei Koltcov",
+      "Vera Ignatenko",
+      "Anton Surkov"
+    ],
+    "n_authors": 4,
+    "published": "2026-11-24",
+    "url": "https://arxiv.org/abs/2611.33426"
+  }
+]
