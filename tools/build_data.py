@@ -38,12 +38,14 @@ def num(s):
 D = {}
 # --- catalog, Supplementary Table S2
 cat = []
-for c in rows('supplement/supp_landscape.tex', 'tab:supp_catalog', 10):
+for c in rows('supplement/supp_landscape.tex', 'tab:supp_catalog', 9):
     x = [clean(v) for v in c]
-    cat.append(dict(name=x[0], dev=x[1], date=x[2], stored=num(re.sub(r'\^\{\\ddagger\}|\$', '', c[3])), active=num(re.sub(r'\$\^\{\\ddagger\}\$', '', c[4])),
-                    arch=x[5], ctx=x[6], lang=x[7], tokens=x[8], license=x[9]))
+    size = re.sub(r'\$?\^\{\\ddagger\}\$?', '', c[3]).split('/')  # stored, or stored/activated where the two differ
+    unit = re.search(r'\\,[BM]', size[-1])[0]; size = [num(s if unit in s else s.strip() + unit) for s in size]
+    cat.append(dict(name=x[0], dev=x[1], date=x[2], stored=size[0], active=size[-1],
+                    arch=x[4], ctx=x[5], lang=x[6], tokens=x[7], license=x[8]))
 assert len(cat) == 48, len(cat); D['catalog'] = cat
-# --- envelope inputs, Supplementary Table S6
+# --- envelope inputs, Supplementary Table S4
 D['fit'] = []
 for c in rows('supplement/supp_framework.tex', 'tab:supp_inputs', 9):
     L, k, d = (int(v) for v in c[3].split('/'))
@@ -54,20 +56,20 @@ D['fitTable'] = [dict(name=clean(c[0]), bounds=[None if clean(v) in ('–', '') 
 for x in D['fit']:  # bytes read per token, recovered from the published RTX 4090 bound (1008 GB/s), which has more digits than T
     b = next(y['bounds'][4] for y in D['fitTable'] if y['name'] == x['name']); assert abs(1008 / b - x['T']) < 0.01; x['T'] = round(1008 / b, 5)
 assert [x['name'] for x in D['fit']] and len(D['fit']) == len(D['fitTable']) == 8
-# --- tokens per sentence, Supplementary Table S25
+# --- tokens per sentence, Supplementary Table S18
 D['langs'] = [dict(name=clean(c[0]), t=[float(v) for v in c[1:]]) for c in rows('supplement/supp_trust.tex', 'tab:supp_tokens', 7) if 'Vocab' not in c[0]]
 D['tokenizers'] = [dict(name=n, vocab=v) for n, v in zip(['TinyLlama 1.1B', 'SmolLM2 1.7B', 'Llama 3.2 1B', 'Qwen3 0.6B', 'Phi-4 mini', 'Gemma 4 E2B'],
     [int(v.strip().replace(',', '')) for c in rows('supplement/supp_trust.tex', 'tab:supp_tokens', 7) if 'Vocab' in c[0] for v in c[1:]])]
-# --- frontier, Figure 7 / Supplementary Table S20
+# --- frontier, Figure 16 / Supplementary Table S15
 D['sizes'] = [0.5, 1.5, 3, 7, 14, 32, 72]; D['frontier'] = []
 for c in rows('supplement/supp_eval.tex', 'supp:tab_threshold', 10):
     v = [None if 'not' in clean(x) or clean(x) in ('–', 'n.r.') else float(clean(x)) for x in c[1:8]]
     D['frontier'].append(dict(task=clean(c[0]), v=v, at90=clean(c[8])))
-# --- network table, Table 5 (used to test the site's port of the model)
+# --- network table, Table 10 (used to test the site's port of the model)
 D['netTable'] = [dict(name=clean(c[0]), v=[float(clean(x).replace(',', '')) for x in c[1:]]) for c in rows('sections/06a_communication.tex', 'tab:network', 14)]
-# --- paradigms, Table 6
-D['paradigms'] = [dict(zip(('name', 'exchange', 'timing', 'signal', 'latencyTex', 'quality', 'risk'), [clean(x) if i != 4 else x for i, x in enumerate(c)])) for c in rows('sections/07_collaboration.tex', 'tab:collab_paradigms', 7)]
-# --- open problems, Table 9
+# --- paradigms, Table 11
+D['paradigms'] = [dict(zip(('name', 'exchange', 'signal', 'latencyTex', 'quality', 'risk'), [clean(x) if i != 3 else x for i, x in enumerate(c)])) for c in rows('sections/07_collaboration.tex', 'tab:collab_paradigms', 6)]
+# --- open problems, Table 18
 D['problems'] = [dict(n=int(c[0]), q=clean(c[1]), why=clean(c[2])) for c in rows('sections/11_synthesis.tex', 'tab:openproblems', 4)]
 assert len(D['problems']) == 12 and len(D['paradigms']) == 6
 D['works'] = int(re.search(r'corpusTotal\}\{(\d+)', rd('corpus_counts.tex'))[1])

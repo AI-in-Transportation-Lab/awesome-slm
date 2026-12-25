@@ -13,7 +13,7 @@ Companion site for "Small Language Models: A Unified Survey". Plain HTML, CSS an
     python3 tools/build_data.py <folder with the LaTeX source>
     node tools/test_model.js
 
-The first command reads the paper's LaTeX tables and rewrites `js/data.js`. The second recomputes Tables 3 and 5 with the page's own code and compares every value with the printed one. Numbers inside sentences are in `index.html`, `js/story.js` and `js/app.js` and must be edited by hand, as must section and table numbers.
+The first command reads the paper's LaTeX tables and rewrites `js/data.js`. The second recomputes Tables 4 and 10 with the page's own code and compares every value with the printed one. Numbers inside sentences are in `index.html`, `js/story.js` and `js/app.js` and must be edited by hand, as must section and table numbers.
 
 | File | What it does |
 |---|---|

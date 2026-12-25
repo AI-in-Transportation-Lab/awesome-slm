@@ -1,4 +1,4 @@
-/* node tools/test_model.js : the site's calculations against the paper's Tables 3 and 5. */
+/* node tools/test_model.js : the site's calculations against the paper's Tables 4 and 10. */
 const fs = require('fs'), path = require('path'), M = require('../js/model.js');
 const w = {}; new Function('window', fs.readFileSync(path.join(__dirname, '../js/data.js'), 'utf8'))(w); const D = w.SLM;
 let n = 0, bad = 0; const eq = (l, a, b, tol) => { n++; if (Math.abs(a - b) > tol) { bad++; console.log('MISMATCH', l, a, b); } };
