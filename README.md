@@ -26,29 +26,29 @@
 
 This list grew out of the survey, which cites every paper under [Papers](#papers). Each link was checked against the paper's title. The model table is the survey's catalog. New arXiv papers arrive every day in a [separate list](#new-on-arxiv) that nobody has screened.
 
-**48** models · **265** papers · **30** tools
+**48** models · **269** papers · **30** tools
 
 ## Contents
 
 - [Models](#models)
 - [Papers](#papers)
-  - [Surveys and position papers](#surveys-and-position-papers) (18)
+  - [Surveys and position papers](#surveys-and-position-papers) (19)
   - [Scaling and foundations](#scaling-and-foundations) (8)
   - [Model reports](#model-reports) (44)
-  - [Architecture and attention](#architecture-and-attention) (11)
+  - [Architecture and attention](#architecture-and-attention) (12)
   - [Training data and distillation](#training-data-and-distillation) (9)
   - [Fine-tuning and adaptation](#fine-tuning-and-adaptation) (8)
   - [Quantization, pruning and cache compression](#quantization-pruning-and-cache-compression) (8)
   - [On-device and edge inference](#on-device-and-edge-inference) (14)
   - [Multimodal and embodied models on device](#multimodal-and-embodied-models-on-device) (6)
-  - [Routing, cascading and task splitting](#routing-cascading-and-task-splitting) (13)
+  - [Routing, cascading and task splitting](#routing-cascading-and-task-splitting) (14)
   - [Speculative and collaborative decoding](#speculative-and-collaborative-decoding) (15)
   - [Private inference and collaborative training](#private-inference-and-collaborative-training) (6)
   - [Multilingual models and tokenization](#multilingual-models-and-tokenization) (11)
   - [Safety, privacy, bias and hallucination](#safety-privacy-bias-and-hallucination) (22)
   - [Healthcare](#healthcare) (16)
   - [Law and finance](#law-and-finance) (10)
-  - [Education, science and engineering](#education-science-and-engineering) (13)
+  - [Education, science and engineering](#education-science-and-engineering) (14)
   - [Energy and sustainability](#energy-and-sustainability) (20)
   - [Benchmarks and evaluation](#benchmarks-and-evaluation) (13)
 - [Tools](#tools)
@@ -130,6 +130,7 @@ Newest first. Names link to the weights. A mixture-of-experts model stores more 
 - [Small Language Models in Healthcare: Capabilities, Challenges, and Future Directions](https://doi.org/10.1109/IC366947.2025.11290378). Rao et al., IC3 2025.
 - [Small Vision-Language Models: A Survey on Compact Architectures and Techniques](https://arxiv.org/abs/2503.10665). Patnaik et al., arXiv 2025.
 - [State of the Art and Future Directions of Small Language Models: A Systematic Review](https://doi.org/10.3390/bdcc9070189). Corradini et al., Big Data and Cognitive Computing 2025.
+- [From Tiny Machine Learning to Tiny Deep Learning: A Survey](https://doi.org/10.1145/3776588). Somvanshi et al., ACM Computing Surveys 2025.
 - [Bias and fairness in large language models: A survey](https://doi.org/10.1162/coli_a_00524). Gallegos et al., Computational Linguistics 2024.
 - [Keep the Cost Down: A Review on Methods to Optimize LLM's KV-Cache Consumption](https://doi.org/10.52202/087200-0146). Shi et al., COLM 2024.
 - [On-Device Language Models: A Comprehensive Review](https://arxiv.org/abs/2409.00088). Xu et al., arXiv 2024.
@@ -195,6 +196,7 @@ Newest first. Names link to the weights. A mixture-of-experts model stores more 
 
 ### Architecture and attention
 
+- [Advancing Intelligent Sequence Modeling: Evolution, Trade-Offs, and Applications of State-Space Architectures from S4 to Mamba—A Survey](https://doi.org/10.1016/j.neucom.2026.135736). Somvanshi et al., Neurocomputing 2027.
 - [Cost-Optimal Grouped-Query Attention for Long-Context Modeling](https://doi.org/10.18653/v1/2025.emnlp-main.272). Chen et al., EMNLP 2025.
 - [Towards Economical Inference: Enabling DeepSeek's Multi-Head Latent Attention in Any Transformer-based LLMs](https://doi.org/10.18653/v1/2025.acl-long.1597). Ji et al., ACL 2025.
 - [Better & Faster Large Language Models via Multi-token Prediction](https://arxiv.org/abs/2404.19737). Gloeckle et al., ICML 2024.
@@ -270,6 +272,7 @@ Newest first. Names link to the weights. A mixture-of-experts model stores more 
 ### Routing, cascading and task splitting
 
 - [Improving Large Models with Small Models: Lower Costs and Better Performance](https://doi.org/10.1016/j.neunet.2025.108276). Chen et al., Neural Networks 2026.
+- [Benchmarking System One Decision Models against Trained Classifiers and Language Models for Automated Decision Gates](https://arxiv.org/abs/2610.00346). Rafe and Das, arXiv 2026.
 - [BEST-Route: Adaptive LLM Routing with Test-Time Optimal Compute](https://arxiv.org/abs/2506.22716). Ding et al., ICML 2025.
 - [Cost-efficient Collaboration between On-device and Cloud Language Models](https://arxiv.org/abs/2502.15964). Narayan et al., ICML 2025.
 - [Division-of-Thoughts: Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents](https://doi.org/10.1145/3696410.3714765). Shao et al., WWW 2025.
@@ -383,6 +386,7 @@ Newest first. Names link to the weights. A mixture-of-experts model stores more 
 
 ### Education, science and engineering
 
+- [Can Small Language Models Be Trusted for Aviation Safety Analysis? A Benchmark Study across Model Sizes Using Real-World Incident Narratives](https://doi.org/10.1016/j.aei.2026.105391). Chhetri and Das, Advanced Engineering Informatics 2027.
 - [Tele-LLMs: A Series of Specialized Large Language Models for Telecommunications](https://doi.org/10.1109/ACCESS.2026.3698683). Maatouk et al., IEEE Access 2026.
 - [From Problem-Solving to Teaching Problem-Solving: Aligning LLMs with Pedagogy using Reinforcement Learning](https://doi.org/10.18653/v1/2025.emnlp-main.15). Dinucu-Jianu et al., EMNLP 2025.
 - [Llama-3.1-FoundationAI-SecurityLLM-Base-8B Technical Report](https://arxiv.org/abs/2504.21039). Kassianik et al., arXiv 2025.
