@@ -126,6 +126,15 @@
     "topic": "surveys"
   },
   {
+    "id": "somvanshi2025tinydl",
+    "title": "From Tiny Machine Learning to Tiny Deep Learning: A Survey",
+    "authors": "Somvanshi et al.",
+    "year": 2025,
+    "venue": "ACM Computing Surveys",
+    "url": "https://doi.org/10.1145/3776588",
+    "topic": "surveys"
+  },
+  {
     "id": "gallegos2024bias",
     "title": "Bias and fairness in large language models: A survey",
     "authors": "Gallegos et al.",
@@ -628,6 +637,15 @@
     "venue": "arXiv",
     "url": "https://arxiv.org/abs/1910.01108",
     "topic": "model-reports"
+  },
+  {
+    "id": "somvanshi2027ssm",
+    "title": "Advancing Intelligent Sequence Modeling: Evolution, Trade-Offs, and Applications of State-Space Architectures from S4 to Mamba—A Survey",
+    "authors": "Somvanshi et al.",
+    "year": 2027,
+    "venue": "Neurocomputing",
+    "url": "https://doi.org/10.1016/j.neucom.2026.135736",
+    "topic": "architecture"
   },
   {
     "id": "chen2025costoptimalgqa",
@@ -1140,6 +1158,15 @@
     "year": 2026,
     "venue": "Neural Networks",
     "url": "https://doi.org/10.1016/j.neunet.2025.108276",
+    "topic": "routing"
+  },
+  {
+    "id": "rafe2026systemone",
+    "title": "Benchmarking System One Decision Models against Trained Classifiers and Language Models for Automated Decision Gates",
+    "authors": "Rafe and Das",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2610.00346",
     "topic": "routing"
   },
   {
@@ -1969,6 +1996,15 @@
     "venue": "NeurIPS",
     "url": "https://doi.org/10.52202/075280-1454",
     "topic": "law-finance"
+  },
+  {
+    "id": "chhetri2027aviation",
+    "title": "Can Small Language Models Be Trusted for Aviation Safety Analysis? A Benchmark Study across Model Sizes Using Real-World Incident Narratives",
+    "authors": "Chhetri and Das",
+    "year": 2027,
+    "venue": "Advanced Engineering Informatics",
+    "url": "https://doi.org/10.1016/j.aei.2026.105391",
+    "topic": "education-science"
   },
   {
     "id": "maatouk2024tele",
