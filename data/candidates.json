@@ -1,5 +1,17 @@
 [
   {
+    "id": "2612.41260",
+    "title": "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration",
+    "authors": [
+      "Kaixuan Sun",
+      "Kangkang Sun",
+      "Xiuzhen Chen"
+    ],
+    "n_authors": 5,
+    "published": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.41260"
+  },
+  {
     "id": "2612.36498",
     "title": "SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving",
     "authors": [

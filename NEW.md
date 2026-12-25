@@ -3,6 +3,7 @@
 
 Found by keyword and updated daily. Nobody has read or checked these papers. The curated list is in [README.md](README.md).
 
+- 2026-12-24 [Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration](https://arxiv.org/abs/2612.41260). Kaixuan Sun et al.
 - 2026-12-22 [SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving](https://arxiv.org/abs/2612.36498). Hyejung Hwang et al.
 - 2026-12-22 [Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017). Ahmed Elmokashfi and Usama Ahmed.
 - 2026-12-21 [A Small-Language-Model Controller for Multi-Constraint Power Allocation in Cell-Free mMIMO](https://arxiv.org/abs/2612.34924). Irched Chafaa et al.

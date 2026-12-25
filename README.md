@@ -516,6 +516,7 @@ Twelve questions the survey leaves open, in three tiers. The [website](https://a
 
 A daily job finds these by keyword. They have not been read or checked.
 
+- 2026-12-24 [Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration](https://arxiv.org/abs/2612.41260). Kaixuan Sun et al.
 - 2026-12-22 [SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving](https://arxiv.org/abs/2612.36498). Hyejung Hwang et al.
 - 2026-12-22 [Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017). Ahmed Elmokashfi and Usama Ahmed.
 - 2026-12-21 [A Small-Language-Model Controller for Multi-Constraint Power Allocation in Cell-Free mMIMO](https://arxiv.org/abs/2612.34924). Irched Chafaa et al.
@@ -530,9 +531,8 @@ A daily job finds these by keyword. They have not been read or checked.
 - 2026-12-16 [Smaller, Cheaper, Faster: Small Language Models Are Competent Chest CT Report Generators](https://arxiv.org/abs/2612.25678). Mahima Chaudhary et al.
 - 2026-12-16 [Streaming Contextual Biasing for On-Device Speech LLMs](https://arxiv.org/abs/2612.27663). Mohammad Sadegh Rasooli et al.
 - 2026-12-15 [CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models](https://arxiv.org/abs/2612.24005). Dongsheng Xu et al.
-- 2026-12-15 [Harness engineering as a capacity substitute for small language models on commodity hardware](https://arxiv.org/abs/2612.27703). Abdüssamet Sökel.
 
-All 58 are in [NEW.md](NEW.md).
+All 59 are in [NEW.md](NEW.md).
 
 ## Cite
 
