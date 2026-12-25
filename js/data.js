@@ -1292,7 +1292,6 @@ window.SLM = {
   {
    "name": "1 Routing",
    "exchange": "Query",
-   "timing": "Before generation",
    "signal": "Predicted difficulty",
    "latencyTex": "$T_R{+}(1{-}p)T_S{+}pT_L$",
    "quality": "Falls as the model gap grows",
@@ -1301,7 +1300,6 @@ window.SLM = {
   {
    "name": "2 Cascading",
    "exchange": "Query, often with draft or scores",
-   "timing": "After an SLM attempt",
    "signal": "Confidence, verifier, or vote",
    "latencyTex": "$T_S+T_V+pT_L$",
    "quality": "Can exceed either model",
@@ -1310,7 +1308,6 @@ window.SLM = {
   {
    "name": "3 Task decomposition",
    "exchange": "Subtasks and results",
-   "timing": "Between steps",
    "signal": "Plan, role, or difficulty",
    "latencyTex": "Longest dependent chain",
    "quality": "Limited by the executor",
@@ -1319,7 +1316,6 @@ window.SLM = {
   {
    "name": "4 Speculative, interleaved",
    "exchange": "Tokens or logits",
-   "timing": "During decoding",
    "signal": "Acceptance or uncertainty",
    "latencyTex": "Round trips per accepted token",
    "quality": "Lossless or tunable",
@@ -1328,7 +1324,6 @@ window.SLM = {
   {
    "name": "5 Privacy-partitioned",
    "exchange": "Sanitized query; sketch or logits",
-   "timing": "Around local generation",
    "signal": "Sensitivity of content",
    "latencyTex": "Cloud time plus local steps",
    "quality": "Usually below LLM with full context",
@@ -1337,7 +1332,6 @@ window.SLM = {
   {
    "name": "6 Collaborative training",
    "exchange": "Data, labels, logits, updates",
-   "timing": "Before deployment",
    "signal": "Sample quality or loss",
    "latencyTex": "That of one model",
    "quality": "Raises SLM or LLM",
@@ -1406,5 +1400,5 @@ window.SLM = {
    "why": "White-box adversarial prefixes send 88–100% of queries to the strong model; 7.5% leakage in one system; two collaborative training methods test no attacks"
   }
  ],
- "works": 304
+ "works": 308
 };
