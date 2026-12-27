@@ -1309,7 +1309,7 @@ window.SLM = {
    "name": "3 Task decomposition",
    "exchange": "Subtasks and results",
    "signal": "Plan, role, or difficulty",
-   "latencyTex": "Longest dependent chain",
+   "latencyTex": "The longest chain of dependent subtasks",
    "quality": "Limited by the executor",
    "risk": "Plan errors spread"
   },
@@ -1317,7 +1317,7 @@ window.SLM = {
    "name": "4 Speculative, interleaved",
    "exchange": "Tokens or logits",
    "signal": "Acceptance or uncertainty",
-   "latencyTex": "Round trips per accepted token",
+   "latencyTex": "The first token, then the time of each round",
    "quality": "Lossless or tunable",
    "risk": "Low acceptance, slow links"
   },
@@ -1325,7 +1325,7 @@ window.SLM = {
    "name": "5 Privacy-partitioned",
    "exchange": "Sanitized query; sketch or logits",
    "signal": "Sensitivity of content",
-   "latencyTex": "Cloud time plus local steps",
+   "latencyTex": "Local rewriting and merging, plus the large model",
    "quality": "Usually below LLM with full context",
    "risk": "Residual leakage"
   },
@@ -1333,7 +1333,7 @@ window.SLM = {
    "name": "6 Collaborative training",
    "exchange": "Data, labels, logits, updates",
    "signal": "Sample quality or loss",
-   "latencyTex": "That of one model",
+   "latencyTex": "That of the model that answers; training is offline",
    "quality": "Raises SLM or LLM",
    "risk": "Noisy data, leaky signals"
   }
@@ -1347,7 +1347,7 @@ window.SLM = {
   {
    "n": 2,
    "q": "How can decoding speed on a given device be predicted before deployment?",
-   "why": "Measured rates reach 0.37 to 0.88 of the bandwidth bound"
+   "why": "Measured rates reach 0.37 to 0.88 of the bandwidth bound; 20 of the 27 come from one report"
   },
   {
    "n": 3,
@@ -1367,7 +1367,7 @@ window.SLM = {
   {
    "n": 6,
    "q": "When does a design found on one accelerator transfer to another?",
-   "why": "Rankings carry over between phone CPUs; optima may differ on NPUs"
+   "why": "Rankings carry over between phone CPUs; the authors expect other optima on neural accelerators"
   },
   {
    "n": 7,
@@ -1377,7 +1377,7 @@ window.SLM = {
   {
    "n": 8,
    "q": "Can edge–cloud speculation pay off beyond short round trips?",
-   "why": "Latency advantage ends near 50 ms in one system; modeled break-even at 30 to 39 ms"
+   "why": "Latency advantage ends near 50 ms in one system; modeled limit for a slow cloud of 93 ms on an idle server, 46 ms at half load, and none at 80% load"
   },
   {
    "n": 9,
@@ -1400,5 +1400,5 @@ window.SLM = {
    "why": "White-box adversarial prefixes send 88–100% of queries to the strong model; 7.5% leakage in one system; two collaborative training methods test no attacks"
   }
  ],
- "works": 308
+ "works": 319
 };
