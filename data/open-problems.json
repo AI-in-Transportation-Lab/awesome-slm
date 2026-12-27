@@ -9,7 +9,7 @@
     "n": 2,
     "tier": "Measurement",
     "question": "How can decoding speed on a given device be predicted before deployment?",
-    "evidence": "Measured rates reach 0.37 to 0.88 of the bandwidth bound"
+    "evidence": "Measured rates reach 0.37 to 0.88 of the bandwidth bound; 20 of the 27 come from one report"
   },
   {
     "n": 3,
@@ -33,7 +33,7 @@
     "n": 6,
     "tier": "Methods at small scale",
     "question": "When does a design found on one accelerator transfer to another?",
-    "evidence": "Rankings carry over between phone CPUs; optima may differ on NPUs"
+    "evidence": "Rankings carry over between phone CPUs; the authors expect other optima on neural accelerators"
   },
   {
     "n": 7,
@@ -45,7 +45,7 @@
     "n": 8,
     "tier": "Methods at small scale",
     "question": "Can edge–cloud speculation pay off beyond short round trips?",
-    "evidence": "Latency advantage ends near 50 ms in one system; modeled break-even at 30 to 39 ms"
+    "evidence": "Latency advantage ends near 50 ms in one system; modeled limit for a slow cloud of 93 ms on an idle server, 46 ms at half load, and none at 80% load"
   },
   {
     "n": 9,
