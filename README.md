@@ -26,26 +26,26 @@
 
 This list grew out of the survey, which cites every paper under [Papers](#papers). Each link was checked against the paper's title. The model table is the survey's catalog. New arXiv papers arrive every day in a [separate list](#new-on-arxiv) that nobody has screened.
 
-**48** models · **269** papers · **30** tools
+**48** models · **280** papers · **30** tools
 
 ## Contents
 
 - [Models](#models)
 - [Papers](#papers)
-  - [Surveys and position papers](#surveys-and-position-papers) (19)
+  - [Surveys and position papers](#surveys-and-position-papers) (22)
   - [Scaling and foundations](#scaling-and-foundations) (8)
   - [Model reports](#model-reports) (44)
   - [Architecture and attention](#architecture-and-attention) (12)
-  - [Training data and distillation](#training-data-and-distillation) (9)
+  - [Training data and distillation](#training-data-and-distillation) (10)
   - [Fine-tuning and adaptation](#fine-tuning-and-adaptation) (8)
-  - [Quantization, pruning and cache compression](#quantization-pruning-and-cache-compression) (8)
-  - [On-device and edge inference](#on-device-and-edge-inference) (14)
+  - [Quantization, pruning and cache compression](#quantization-pruning-and-cache-compression) (11)
+  - [On-device and edge inference](#on-device-and-edge-inference) (15)
   - [Multimodal and embodied models on device](#multimodal-and-embodied-models-on-device) (6)
   - [Routing, cascading and task splitting](#routing-cascading-and-task-splitting) (14)
-  - [Speculative and collaborative decoding](#speculative-and-collaborative-decoding) (15)
+  - [Speculative and collaborative decoding](#speculative-and-collaborative-decoding) (16)
   - [Private inference and collaborative training](#private-inference-and-collaborative-training) (6)
   - [Multilingual models and tokenization](#multilingual-models-and-tokenization) (11)
-  - [Safety, privacy, bias and hallucination](#safety-privacy-bias-and-hallucination) (22)
+  - [Safety, privacy, bias and hallucination](#safety-privacy-bias-and-hallucination) (24)
   - [Healthcare](#healthcare) (16)
   - [Law and finance](#law-and-finance) (10)
   - [Education, science and engineering](#education-science-and-engineering) (14)
@@ -135,6 +135,9 @@ Newest first. Names link to the weights. A mixture-of-experts model stores more 
 - [Keep the Cost Down: A Review on Methods to Optimize LLM's KV-Cache Consumption](https://doi.org/10.52202/087200-0146). Shi et al., COLM 2024.
 - [On-Device Language Models: A Comprehensive Review](https://arxiv.org/abs/2409.00088). Xu et al., arXiv 2024.
 - [Small Language Models: Survey, Measurements, and Insights](https://arxiv.org/abs/2409.15790). Lu et al., arXiv 2024.
+- [What Is the Role of Small Models in the LLM Era?: A Survey](https://doi.org/10.1162/coli.a.652). Chen and Varoquaux, Computational Linguistics 2026.
+- [A Review on Edge Large Language Models: Design, Execution, and Applications](https://doi.org/10.1145/3719664). Zheng et al., ACM Computing Surveys 2025.
+- [Unlocking Efficiency in Large Language Model Inference: A Comprehensive Survey of Speculative Decoding](https://doi.org/10.18653/v1/2024.findings-acl.456). Xia et al., Findings of ACL 2024.
 
 ### Scaling and foundations
 
@@ -220,6 +223,7 @@ Newest first. Names link to the weights. A mixture-of-experts model stores more 
 - [D4: Improving LLM Pretraining via Document De-Duplication and Diversification](https://doi.org/10.52202/075280-2348). Tirumala et al., NeurIPS 2023.
 - [The BigScience ROOTS Corpus: A 1.6TB Composite Multilingual Dataset](https://arxiv.org/abs/2303.03915). Laurençon et al., NeurIPS 2022.
 - [Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531). Hinton et al., arXiv 2015.
+- [Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes](https://doi.org/10.18653/v1/2023.findings-acl.507). Hsieh et al., Findings of ACL 2023.
 
 ### Fine-tuning and adaptation
 
@@ -242,6 +246,9 @@ Newest first. Names link to the weights. A mixture-of-experts model stores more 
 - [MobileQuant: Mobile-friendly Quantization for On-device Language Models](https://doi.org/10.18653/v1/2024.findings-emnlp.570). Tan et al., Findings of EMNLP 2024.
 - [OPTQ: Accurate Quantization for Generative Pre-trained Transformers](https://arxiv.org/abs/2210.17323). Frantar et al., ICLR 2023.
 - [Understanding INT4 Quantization for Language Models: Latency Speedup, Composability, and Failure Cases](https://arxiv.org/abs/2301.12017). Wu et al., ICML 2023.
+- [The Era of 1-bit LLMs: All Large Language Models Are in 1.58 Bits](https://arxiv.org/abs/2402.17764). Ma et al., arXiv 2024.
+- [SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot](https://arxiv.org/abs/2301.00774). Frantar and Alistarh, ICML 2023.
+- [A Simple and Effective Pruning Approach for Large Language Models](https://arxiv.org/abs/2306.11695). Sun et al., ICLR 2024.
 
 ### On-device and edge inference
 
@@ -259,6 +266,7 @@ Newest first. Names link to the weights. A mixture-of-experts model stores more 
 - [Cambricon-LLM: A Chiplet-Based Hybrid Architecture for On-Device Inference of 70B LLM](https://doi.org/10.1109/MICRO61859.2024.00108). Yu et al., MICRO 2024.
 - [Enhancing On-Device LLM Inference with Historical Cloud-Based LLM Interactions](https://doi.org/10.1145/3637528.3671679). Ding et al., KDD 2024.
 - [PowerInfer-2: Fast Large Language Model Inference on a Smartphone](https://arxiv.org/abs/2406.06282). Xue et al., arXiv 2024.
+- [MELTing Point: Mobile Evaluation of Language Transformers](https://doi.org/10.1145/3636534.3690668). Laskaridis et al., MobiCom 2024.
 
 ### Multimodal and embodied models on device
 
@@ -303,6 +311,7 @@ Newest first. Names link to the weights. A mixture-of-experts model stores more 
 - [Fast and slow generating: An empirical study on large and small language models collaborative decoding](https://arxiv.org/abs/2406.12295). Zhang et al., arXiv 2024.
 - [Tuning Language Models by Proxy](https://doi.org/10.52202/087200-0094). Liu et al., COLM 2024.
 - [Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192). Leviathan et al., ICML 2023.
+- [A Novel Hat-Shaped Device-Cloud Collaborative Inference Framework for Large Language Models](https://doi.org/10.1109/infocom59046.2026.11571521). Xie et al., IEEE INFOCOM 2026.
 
 ### Private inference and collaborative training
 
@@ -351,6 +360,8 @@ Newest first. Names link to the weights. A mixture-of-experts model stores more 
 - [On the Calibration of Large Language Models and Alignment](https://doi.org/10.18653/v1/2023.findings-emnlp.654). Zhu et al., Findings of EMNLP 2023.
 - [Understanding the Effect of Model Compression on Social Bias in Large Language Models](https://arxiv.org/abs/2312.05662). Gonçalves and Strubell, EMNLP 2023.
 - [When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories](https://doi.org/10.18653/v1/2023.acl-long.546). Mallen et al., ACL 2023.
+- [Llama Guard 3-1B-INT4: Compact and Efficient Safeguard for Human-AI Conversations](https://arxiv.org/abs/2411.17713). Fedorov et al., arXiv 2024.
+- [Do Membership Inference Attacks Work on Large Language Models?](https://arxiv.org/abs/2402.07841). Duan et al., COLM 2024.
 
 ### Healthcare
 
