@@ -56,11 +56,11 @@ D['fitTable'] = [dict(name=clean(c[0]), bounds=[None if clean(v) in ('–', '') 
 for x in D['fit']:  # bytes read per token, recovered from the published RTX 4090 bound (1008 GB/s), which has more digits than T
     b = next(y['bounds'][4] for y in D['fitTable'] if y['name'] == x['name']); assert abs(1008 / b - x['T']) < 0.01; x['T'] = round(1008 / b, 5)
 assert [x['name'] for x in D['fit']] and len(D['fit']) == len(D['fitTable']) == 8
-# --- tokens per sentence, Supplementary Table S18
+# --- tokens per sentence, Supplementary Table S20
 D['langs'] = [dict(name=clean(c[0]), t=[float(v) for v in c[1:]]) for c in rows('supplement/supp_trust.tex', 'tab:supp_tokens', 7) if 'Vocab' not in c[0]]
 D['tokenizers'] = [dict(name=n, vocab=v) for n, v in zip(['TinyLlama 1.1B', 'SmolLM2 1.7B', 'Llama 3.2 1B', 'Qwen3 0.6B', 'Phi-4 mini', 'Gemma 4 E2B'],
     [int(v.strip().replace(',', '')) for c in rows('supplement/supp_trust.tex', 'tab:supp_tokens', 7) if 'Vocab' in c[0] for v in c[1:]])]
-# --- frontier, Figure 16 / Supplementary Table S15
+# --- frontier, Figure 16 / Supplementary Table S16
 D['sizes'] = [0.5, 1.5, 3, 7, 14, 32, 72]; D['frontier'] = []
 for c in rows('supplement/supp_eval.tex', 'supp:tab_threshold', 10):
     v = [None if 'not' in clean(x) or clean(x) in ('–', 'n.r.') else float(clean(x)) for x in c[1:8]]
@@ -68,7 +68,11 @@ for c in rows('supplement/supp_eval.tex', 'supp:tab_threshold', 10):
 # --- network table, Table 10 (used to test the site's port of the model)
 D['netTable'] = [dict(name=clean(c[0]), v=[float(clean(x).replace(',', '')) for x in c[1:]]) for c in rows('sections/06a_communication.tex', 'tab:network', 14)]
 # --- paradigms, Table 11
-D['paradigms'] = [dict(zip(('name', 'exchange', 'signal', 'latencyTex', 'quality', 'risk'), [clean(x) if i != 3 else x for i, x in enumerate(c)])) for c in rows('sections/07_collaboration.tex', 'tab:collab_paradigms', 6)]
+# Formulas the page cannot typeset are worded here, keyed by the LaTeX, so a changed formula stops the script.
+WORDS = {r'$\max_{c}\sum_{i\in c}T_i$': 'The longest chain of dependent subtasks', r'$T_1+n\,T_{\mathrm{round}}$': 'The first token, then the time of each round',
+         r'$T_{\mathrm{loc}}+T_L$': 'Local rewriting and merging, plus the large model', r'$T_S$ or $T_L$; training is offline': 'That of the model that answers; training is offline'}
+def latency(x): return WORDS[x] if '\\' in x or ' or ' in x else x
+D['paradigms'] = [dict(zip(('name', 'exchange', 'signal', 'latencyTex', 'quality', 'risk'), [clean(x) if i != 3 else latency(x) for i, x in enumerate(c)])) for c in rows('sections/07_collaboration.tex', 'tab:collab_paradigms', 6)]
 # --- open problems, Table 18
 D['problems'] = [dict(n=int(c[0]), q=clean(c[1]), why=clean(c[2])) for c in rows('sections/11_synthesis.tex', 'tab:openproblems', 4)]
 assert len(D['problems']) == 12 and len(D['paradigms']) == 6
