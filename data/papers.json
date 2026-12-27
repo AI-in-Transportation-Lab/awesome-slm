@@ -171,6 +171,33 @@
     "topic": "surveys"
   },
   {
+    "id": "chen2024role",
+    "title": "What Is the Role of Small Models in the LLM Era?: A Survey",
+    "authors": "Chen and Varoquaux",
+    "year": 2026,
+    "venue": "Computational Linguistics",
+    "url": "https://doi.org/10.1162/coli.a.652",
+    "topic": "surveys"
+  },
+  {
+    "id": "zheng2025edgellm",
+    "title": "A Review on Edge Large Language Models: Design, Execution, and Applications",
+    "authors": "Zheng et al.",
+    "year": 2025,
+    "venue": "ACM Computing Surveys",
+    "url": "https://doi.org/10.1145/3719664",
+    "topic": "surveys"
+  },
+  {
+    "id": "xia2024specsurvey",
+    "title": "Unlocking Efficiency in Large Language Model Inference: A Comprehensive Survey of Speculative Decoding",
+    "authors": "Xia et al.",
+    "year": 2024,
+    "venue": "Findings of ACL",
+    "url": "https://doi.org/10.18653/v1/2024.findings-acl.456",
+    "topic": "surveys"
+  },
+  {
     "id": "sardana2024beyond",
     "title": "Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws",
     "authors": "Sardana et al.",
@@ -828,6 +855,15 @@
     "topic": "data-distillation"
   },
   {
+    "id": "hsieh2023distilling",
+    "title": "Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes",
+    "authors": "Hsieh et al.",
+    "year": 2023,
+    "venue": "Findings of ACL",
+    "url": "https://doi.org/10.18653/v1/2023.findings-acl.507",
+    "topic": "data-distillation"
+  },
+  {
     "id": "cai2025promptladder",
     "title": "Prompt-Ladder: Memory-efficient prompt tuning for vision-language models on edge devices",
     "authors": "Cai et al.",
@@ -972,6 +1008,33 @@
     "topic": "compression"
   },
   {
+    "id": "ma2024bitnet158",
+    "title": "The Era of 1-bit LLMs: All Large Language Models Are in 1.58 Bits",
+    "authors": "Ma et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2402.17764",
+    "topic": "compression"
+  },
+  {
+    "id": "frantar2023sparsegpt",
+    "title": "SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot",
+    "authors": "Frantar and Alistarh",
+    "year": 2023,
+    "venue": "ICML",
+    "url": "https://arxiv.org/abs/2301.00774",
+    "topic": "compression"
+  },
+  {
+    "id": "sun2024wanda",
+    "title": "A Simple and Effective Pruning Approach for Large Language Models",
+    "authors": "Sun et al.",
+    "year": 2024,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/abs/2306.11695",
+    "topic": "compression"
+  },
+  {
     "id": "mitra2026ssm",
     "title": "Characterizing State Space Model and Hybrid Language Model Performance with Long Context",
     "authors": "Mitra et al.",
@@ -1095,6 +1158,15 @@
     "year": 2024,
     "venue": "arXiv",
     "url": "https://arxiv.org/abs/2406.06282",
+    "topic": "edge"
+  },
+  {
+    "id": "laskaridis2024melting",
+    "title": "MELTing Point: Mobile Evaluation of Language Transformers",
+    "authors": "Laskaridis et al.",
+    "year": 2024,
+    "venue": "MobiCom",
+    "url": "https://doi.org/10.1145/3636534.3690668",
     "topic": "edge"
   },
   {
@@ -1410,6 +1482,15 @@
     "year": 2023,
     "venue": "ICML",
     "url": "https://arxiv.org/abs/2211.17192",
+    "topic": "speculative"
+  },
+  {
+    "id": "xie2026hat",
+    "title": "A Novel Hat-Shaped Device-Cloud Collaborative Inference Framework for Large Language Models",
+    "authors": "Xie et al.",
+    "year": 2026,
+    "venue": "IEEE INFOCOM",
+    "url": "https://doi.org/10.1109/infocom59046.2026.11571521",
     "topic": "speculative"
   },
   {
@@ -1761,6 +1842,24 @@
     "year": 2023,
     "venue": "ACL",
     "url": "https://doi.org/10.18653/v1/2023.acl-long.546",
+    "topic": "trust"
+  },
+  {
+    "id": "fedorov2024llamaguard",
+    "title": "Llama Guard 3-1B-INT4: Compact and Efficient Safeguard for Human-AI Conversations",
+    "authors": "Fedorov et al.",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2411.17713",
+    "topic": "trust"
+  },
+  {
+    "id": "duan2024membership",
+    "title": "Do Membership Inference Attacks Work on Large Language Models?",
+    "authors": "Duan et al.",
+    "year": 2024,
+    "venue": "COLM",
+    "url": "https://arxiv.org/abs/2402.07841",
     "topic": "trust"
   },
   {
