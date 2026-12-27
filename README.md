@@ -26,7 +26,7 @@
 
 This list grew out of the survey, which cites every paper under [Papers](#papers). Each link was checked against the paper's title. The model table is the survey's catalog. New arXiv papers arrive every day in a [separate list](#new-on-arxiv) that nobody has screened.
 
-**48** models · **280** papers · **30** tools
+**48** models · **281** papers · **30** tools
 
 ## Contents
 
@@ -35,7 +35,7 @@ This list grew out of the survey, which cites every paper under [Papers](#papers
   - [Surveys and position papers](#surveys-and-position-papers) (22)
   - [Scaling and foundations](#scaling-and-foundations) (8)
   - [Model reports](#model-reports) (44)
-  - [Architecture and attention](#architecture-and-attention) (12)
+  - [Architecture and attention](#architecture-and-attention) (13)
   - [Training data and distillation](#training-data-and-distillation) (10)
   - [Fine-tuning and adaptation](#fine-tuning-and-adaptation) (8)
   - [Quantization, pruning and cache compression](#quantization-pruning-and-cache-compression) (11)
@@ -211,6 +211,7 @@ Newest first. Names link to the weights. A mixture-of-experts model stores more 
 - [GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints](https://doi.org/10.18653/v1/2023.emnlp-main.298). Ainslie et al., EMNLP 2023.
 - [Fast Transformer Decoding: One Write-Head Is All You Need](https://arxiv.org/abs/1911.02150). Shazeer, arXiv 2019.
 - [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](https://arxiv.org/abs/1701.06538). Shazeer et al., ICLR 2017.
+- [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://jmlr.org/papers/v23/21-0998.html). Fedus et al., JMLR 2022.
 
 ### Training data and distillation
 

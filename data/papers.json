@@ -774,6 +774,15 @@
     "topic": "architecture"
   },
   {
+    "id": "fedus2022switch",
+    "title": "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
+    "authors": "Fedus et al.",
+    "year": 2022,
+    "venue": "JMLR",
+    "url": "https://jmlr.org/papers/v23/21-0998.html",
+    "topic": "architecture"
+  },
+  {
     "id": "ni2025supertiny",
     "title": "From Large to Super-Tiny: End-to-End Optimization for Cost-Efficient LLMs",
     "authors": "Ni et al.",
