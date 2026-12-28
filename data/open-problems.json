@@ -33,7 +33,7 @@
     "n": 6,
     "tier": "Methods at small scale",
     "question": "When does a design found on one accelerator transfer to another?",
-    "evidence": "Rankings carry over between phone CPUs; the authors expect other optima on neural accelerators"
+    "evidence": "Rankings carry over between phone CPUs; the authors caution that optima may differ on neural accelerators"
   },
   {
     "n": 7,
