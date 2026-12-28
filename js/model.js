@@ -30,10 +30,10 @@
   };
   const NETS = [
     { id: '2G', ul: 55e3, dl: 110e3, rtt: .260, au: 4.5e-6, ad: 4.5e-6, p: .25, loss: 0, rto: 1 },
-    { id: '4G', ul: 50e6, dl: 130e6, rtt: .0659, au: 79.5e-9, ad: 15.0e-9, p: .58, loss: 0, rto: 1 },
+    { id: '4G', ul: 50e6, dl: 130e6, rtt: .0659, au: 79.5e-9, ad: 15.0e-9, p: .575, loss: 0, rto: 1 },
     { id: '5G', ul: 130e6, dl: 880e6, rtt: .0436, au: 32.2e-9, ad: 15.4e-9, p: .81, loss: 0, rto: 1 },
     { id: 'Wi-Fi', ul: 248e6, dl: 258e6, rtt: .050, au: 283.2e-9, ad: 137.0e-9, p: .133, loss: 0, rto: 1 },
-    { id: 'Unstable', ul: 7.5e6, dl: 20e6, rtt: .068, au: 79.5e-9, ad: 15.0e-9, p: .58, loss: .05, rto: 1 }
+    { id: 'Unstable', ul: 7.5e6, dl: 20e6, rtt: .068, au: 79.5e-9, ad: 15.0e-9, p: .575, loss: .05, rto: 1 }
   ];
   const tokensPerRound = (a, k) => a >= 1 ? k + 1 : (1 - Math.pow(a, k + 1)) / (1 - a);
   const wait = (c, s) => c.rho * s / (2 * (1 - c.rho));
