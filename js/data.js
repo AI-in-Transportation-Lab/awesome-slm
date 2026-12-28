@@ -1212,7 +1212,7 @@ window.SLM = {
     20.6,
     21.0,
     19.9,
-    20.7
+    20.6
    ]
   },
   {
@@ -1227,10 +1227,10 @@ window.SLM = {
     15.6,
     44.5,
     1392.0,
-    42.6,
+    42.5,
     36.0,
     64.2,
-    56.8
+    56.6
    ]
   },
   {
@@ -1245,10 +1245,10 @@ window.SLM = {
     8.5,
     12.1,
     32.1,
-    32.2,
+    32.1,
     33.4,
     27.9,
-    33.8
+    33.7
    ]
   },
   {
@@ -1263,10 +1263,10 @@ window.SLM = {
     8.1,
     11.6,
     55.6,
-    55.6,
+    55.5,
     56.7,
     51.5,
-    57.2
+    57.1
    ]
   },
   {
@@ -1281,10 +1281,10 @@ window.SLM = {
     10.1,
     64.9,
     3617.0,
-    68.3,
+    68.2,
     48.7,
     140.0,
-    95.9
+    95.6
    ]
   }
  ],
@@ -1367,7 +1367,7 @@ window.SLM = {
   {
    "n": 6,
    "q": "When does a design found on one accelerator transfer to another?",
-   "why": "Rankings carry over between phone CPUs; the authors expect other optima on neural accelerators"
+   "why": "Rankings carry over between phone CPUs; the authors caution that optima may differ on neural accelerators"
   },
   {
    "n": 7,
