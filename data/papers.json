@@ -253,7 +253,7 @@
   },
   {
     "id": "hoffmann2022chinchilla",
-    "title": "Training Compute-Optimal Large Language Models",
+    "title": "An empirical analysis of compute-optimal large language model training",
     "authors": "Hoffmann et al.",
     "year": 2022,
     "venue": "NeurIPS",

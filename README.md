@@ -147,7 +147,7 @@ Newest first. Names link to the weights. A mixture-of-experts model stores more 
 - [Textbooks Are All You Need](https://arxiv.org/abs/2306.11644). Gunasekar et al., arXiv 2023.
 - [TinyStories: How Small Can Language Models Be and Still Speak Coherent English?](https://arxiv.org/abs/2305.07759). Eldan and Li, arXiv 2023.
 - [Emergent Abilities of Large Language Models](https://arxiv.org/abs/2206.07682). Wei et al., Transactions on Machine Learning Research 2022.
-- [Training Compute-Optimal Large Language Models](https://doi.org/10.52202/068431-2176). Hoffmann et al., NeurIPS 2022.
+- [An empirical analysis of compute-optimal large language model training](https://doi.org/10.52202/068431-2176). Hoffmann et al., NeurIPS 2022.
 - [It’s not just size that matters: Small language models are also few-shot learners](https://doi.org/10.18653/v1/2021.naacl-main.185). Schick and Schütze, NAACL 2021.
 
 ### Model reports
