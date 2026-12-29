@@ -3,7 +3,15 @@
 
 Found by keyword and updated daily. Nobody has read or checked these papers. The curated list is in [README.md](README.md).
 
+- 2026-12-28 [Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models](https://arxiv.org/abs/2612.45380). Kinga Tshering et al.
+- 2026-12-28 [Characterizing and Exploiting Dispatch Regimes in Heterogeneous On-Device LLM Inference](https://arxiv.org/abs/2612.44062). Seongjin Yun et al.
+- 2026-12-28 [CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback](https://arxiv.org/abs/2612.44518). Jiaxin Bai et al.
+- 2026-12-28 [Measure the Cheap Classifier First: When Does a Mesh of Small Language Models Pay Off?](https://arxiv.org/abs/2612.45058). Vivek Kumar Singh.
+- 2026-12-28 [QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference](https://arxiv.org/abs/2612.44512). Seong Hoon Seo et al.
+- 2026-12-27 [AEGIS: On-Device, Reversible Redaction of Client Information in Lawyers' Prompts to Cloud Language Models](https://arxiv.org/abs/2612.43974). Or Cohen-Sasson.
+- 2026-12-25 [Acting on Choices That Do Not Stand: Small language models, lost decisions, and the price of a check](https://arxiv.org/abs/2612.42274). Santhosh Kumar Ravindran.
 - 2026-12-24 [Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration](https://arxiv.org/abs/2612.41260). Kaixuan Sun et al.
+- 2026-12-23 [Insights into AI-Generated Phishing Emails: Quality, Manipulation, and Evasion Strength](https://arxiv.org/abs/2612.41528). Arifa I. Champa et al.
 - 2026-12-22 [SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving](https://arxiv.org/abs/2612.36498). Hyejung Hwang et al.
 - 2026-12-22 [Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017). Ahmed Elmokashfi and Usama Ahmed.
 - 2026-12-21 [A Small-Language-Model Controller for Multi-Constraint Power Allocation in Cell-Free mMIMO](https://arxiv.org/abs/2612.34924). Irched Chafaa et al.

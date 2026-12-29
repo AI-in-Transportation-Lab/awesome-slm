@@ -1,5 +1,83 @@
 [
   {
+    "id": "2612.45380",
+    "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+    "authors": [
+      "Kinga Tshering",
+      "Sumon Das",
+      "Shahriyar Zaman Ridoy"
+    ],
+    "n_authors": 7,
+    "published": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.45380"
+  },
+  {
+    "id": "2612.44062",
+    "title": "Characterizing and Exploiting Dispatch Regimes in Heterogeneous On-Device LLM Inference",
+    "authors": [
+      "Seongjin Yun",
+      "Gunju Park",
+      "Seungtae Hong"
+    ],
+    "n_authors": 5,
+    "published": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.44062"
+  },
+  {
+    "id": "2612.44518",
+    "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+    "authors": [
+      "Jiaxin Bai",
+      "Jiaxuan Xiong",
+      "Weizhi Fei"
+    ],
+    "n_authors": 15,
+    "published": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.44518"
+  },
+  {
+    "id": "2612.45058",
+    "title": "Measure the Cheap Classifier First: When Does a Mesh of Small Language Models Pay Off?",
+    "authors": [
+      "Vivek Kumar Singh"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.45058"
+  },
+  {
+    "id": "2612.44512",
+    "title": "QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference",
+    "authors": [
+      "Seong Hoon Seo",
+      "Donghyun Lee",
+      "Geonha Lee"
+    ],
+    "n_authors": 6,
+    "published": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.44512"
+  },
+  {
+    "id": "2612.43974",
+    "title": "AEGIS: On-Device, Reversible Redaction of Client Information in Lawyers' Prompts to Cloud Language Models",
+    "authors": [
+      "Or Cohen-Sasson"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-27",
+    "url": "https://arxiv.org/abs/2612.43974"
+  },
+  {
+    "id": "2612.42274",
+    "title": "Acting on Choices That Do Not Stand: Small language models, lost decisions, and the price of a check",
+    "authors": [
+      "Santhosh Kumar Ravindran"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-25",
+    "url": "https://arxiv.org/abs/2612.42274"
+  },
+  {
     "id": "2612.41260",
     "title": "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration",
     "authors": [
@@ -10,6 +88,18 @@
     "n_authors": 5,
     "published": "2026-12-24",
     "url": "https://arxiv.org/abs/2612.41260"
+  },
+  {
+    "id": "2612.41528",
+    "title": "Insights into AI-Generated Phishing Emails: Quality, Manipulation, and Evasion Strength",
+    "authors": [
+      "Arifa I. Champa",
+      "Md Fazle Rabbi",
+      "Minhaz F. Zibran"
+    ],
+    "n_authors": 3,
+    "published": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.41528"
   },
   {
     "id": "2612.36498",
