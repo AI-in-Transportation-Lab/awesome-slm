@@ -1,5 +1,37 @@
 [
   {
+    "id": "2612.46468",
+    "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+    "authors": [
+      "Muzammil Behzad"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.46468"
+  },
+  {
+    "id": "2612.47034",
+    "title": "LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models",
+    "authors": [
+      "Chamara Vishwajith",
+      "Viranga Weerabandara",
+      "Kavindu Rathnayaka"
+    ],
+    "n_authors": 4,
+    "published": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.47034"
+  },
+  {
+    "id": "2612.46551",
+    "title": "SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs",
+    "authors": [
+      "Wei Zhang"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.46551"
+  },
+  {
     "id": "2612.45380",
     "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
     "authors": [

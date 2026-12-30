@@ -3,6 +3,9 @@
 
 Found by keyword and updated daily. Nobody has read or checked these papers. The curated list is in [README.md](README.md).
 
+- 2026-12-29 [Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration](https://arxiv.org/abs/2612.46468). Muzammil Behzad.
+- 2026-12-29 [LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models](https://arxiv.org/abs/2612.47034). Chamara Vishwajith et al.
+- 2026-12-29 [SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs](https://arxiv.org/abs/2612.46551). Wei Zhang.
 - 2026-12-28 [Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models](https://arxiv.org/abs/2612.45380). Kinga Tshering et al.
 - 2026-12-28 [Characterizing and Exploiting Dispatch Regimes in Heterogeneous On-Device LLM Inference](https://arxiv.org/abs/2612.44062). Seongjin Yun et al.
 - 2026-12-28 [CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback](https://arxiv.org/abs/2612.44518). Jiaxin Bai et al.
