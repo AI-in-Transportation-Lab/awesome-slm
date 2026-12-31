@@ -528,6 +528,10 @@ Twelve questions the survey leaves open, in three tiers. The [website](https://a
 
 A daily job finds these by keyword. They have not been read or checked.
 
+- 2026-12-30 [From Static Knowledge to Adaptive Decisions: Knowledge-Augmented LLM Decision-Making in StarCraft II](https://arxiv.org/abs/2612.47877). Senhao Yang et al.
+- 2026-12-30 [Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions](https://arxiv.org/abs/2612.49036). Anthonio Oladimeji Gabriel et al.
+- 2026-12-30 [Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks](https://arxiv.org/abs/2612.48121). Longchao Da et al.
+- 2026-12-30 [SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models](https://arxiv.org/abs/2612.48084). Antonio Pelusi et al.
 - 2026-12-29 [Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration](https://arxiv.org/abs/2612.46468). Muzammil Behzad.
 - 2026-12-29 [LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models](https://arxiv.org/abs/2612.47034). Chamara Vishwajith et al.
 - 2026-12-29 [SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs](https://arxiv.org/abs/2612.46551). Wei Zhang.
@@ -539,12 +543,8 @@ A daily job finds these by keyword. They have not been read or checked.
 - 2026-12-27 [AEGIS: On-Device, Reversible Redaction of Client Information in Lawyers' Prompts to Cloud Language Models](https://arxiv.org/abs/2612.43974). Or Cohen-Sasson.
 - 2026-12-25 [Acting on Choices That Do Not Stand: Small language models, lost decisions, and the price of a check](https://arxiv.org/abs/2612.42274). Santhosh Kumar Ravindran.
 - 2026-12-24 [Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration](https://arxiv.org/abs/2612.41260). Kaixuan Sun et al.
-- 2026-12-23 [Insights into AI-Generated Phishing Emails: Quality, Manipulation, and Evasion Strength](https://arxiv.org/abs/2612.41528). Arifa I. Champa et al.
-- 2026-12-22 [SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving](https://arxiv.org/abs/2612.36498). Hyejung Hwang et al.
-- 2026-12-22 [Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017). Ahmed Elmokashfi and Usama Ahmed.
-- 2026-12-21 [A Small-Language-Model Controller for Multi-Constraint Power Allocation in Cell-Free mMIMO](https://arxiv.org/abs/2612.34924). Irched Chafaa et al.
 
-All 70 are in [NEW.md](NEW.md).
+All 74 are in [NEW.md](NEW.md).
 
 ## Cite
 

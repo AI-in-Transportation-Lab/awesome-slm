@@ -1,5 +1,53 @@
 [
   {
+    "id": "2612.47877",
+    "title": "From Static Knowledge to Adaptive Decisions: Knowledge-Augmented LLM Decision-Making in StarCraft II",
+    "authors": [
+      "Senhao Yang",
+      "Chen Huang",
+      "Haoxi Wang"
+    ],
+    "n_authors": 8,
+    "published": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.47877"
+  },
+  {
+    "id": "2612.49036",
+    "title": "Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions",
+    "authors": [
+      "Anthonio Oladimeji Gabriel",
+      "Dimeji Olawuyi",
+      "Oloruntoba Ajayi"
+    ],
+    "n_authors": 4,
+    "published": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.49036"
+  },
+  {
+    "id": "2612.48121",
+    "title": "Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks",
+    "authors": [
+      "Longchao Da",
+      "Yuying Wang",
+      "Peiyang Hong"
+    ],
+    "n_authors": 8,
+    "published": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48121"
+  },
+  {
+    "id": "2612.48084",
+    "title": "SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models",
+    "authors": [
+      "Antonio Pelusi",
+      "Stefano Braghin",
+      "Alberto Trombetta"
+    ],
+    "n_authors": 3,
+    "published": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48084"
+  },
+  {
     "id": "2612.46468",
     "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
     "authors": [
