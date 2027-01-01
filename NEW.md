@@ -3,10 +3,13 @@
 
 Found by keyword and updated daily. Nobody has read or checked these papers. The curated list is in [README.md](README.md).
 
+- 2026-12-31 [Matched-Yield Comparisons of Small Language Models and Copy Scripts for Checkable Telemetry Anomaly Explanations](https://arxiv.org/abs/2612.49682). Jorge Ramón Fonseca Cacho.
 - 2026-12-30 [From Static Knowledge to Adaptive Decisions: Knowledge-Augmented LLM Decision-Making in StarCraft II](https://arxiv.org/abs/2612.47877). Senhao Yang et al.
 - 2026-12-30 [Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions](https://arxiv.org/abs/2612.49036). Anthonio Oladimeji Gabriel et al.
 - 2026-12-30 [Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks](https://arxiv.org/abs/2612.48121). Longchao Da et al.
 - 2026-12-30 [SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models](https://arxiv.org/abs/2612.48084). Antonio Pelusi et al.
+- 2026-12-30 [SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216). Shih-Hsuan Chiu and Ming-Syan Chen.
+- 2026-12-30 [Verifiable State-Machine Plans for Small Language Model Agents](https://arxiv.org/abs/2612.49260). Ahmed Elsheikh et al.
 - 2026-12-29 [Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration](https://arxiv.org/abs/2612.46468). Muzammil Behzad.
 - 2026-12-29 [LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models](https://arxiv.org/abs/2612.47034). Chamara Vishwajith et al.
 - 2026-12-29 [SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs](https://arxiv.org/abs/2612.46551). Wei Zhang.

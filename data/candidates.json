@@ -1,5 +1,15 @@
 [
   {
+    "id": "2612.49682",
+    "title": "Matched-Yield Comparisons of Small Language Models and Copy Scripts for Checkable Telemetry Anomaly Explanations",
+    "authors": [
+      "Jorge Ramón Fonseca Cacho"
+    ],
+    "n_authors": 1,
+    "published": "2026-12-31",
+    "url": "https://arxiv.org/abs/2612.49682"
+  },
+  {
     "id": "2612.47877",
     "title": "From Static Knowledge to Adaptive Decisions: Knowledge-Augmented LLM Decision-Making in StarCraft II",
     "authors": [
@@ -46,6 +56,29 @@
     "n_authors": 3,
     "published": "2026-12-30",
     "url": "https://arxiv.org/abs/2612.48084"
+  },
+  {
+    "id": "2612.49216",
+    "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+    "authors": [
+      "Shih-Hsuan Chiu",
+      "Ming-Syan Chen"
+    ],
+    "n_authors": 2,
+    "published": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.49216"
+  },
+  {
+    "id": "2612.49260",
+    "title": "Verifiable State-Machine Plans for Small Language Model Agents",
+    "authors": [
+      "Ahmed Elsheikh",
+      "Zachary Land",
+      "Ahmed Samir"
+    ],
+    "n_authors": 5,
+    "published": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.49260"
   },
   {
     "id": "2612.46468",
